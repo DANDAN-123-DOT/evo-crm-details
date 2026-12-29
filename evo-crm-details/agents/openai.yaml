@@ -1,0 +1,4 @@
+interface:
+  display_name: "EVO CRM 详情页组件库"
+  short_description: "按 EVO CRM 规范选用详情页 62 张业务卡片、补全 12 种状态并复用 Figma 原稿"
+  default_prompt: "用 $evo-crm-details 根据我的业务对象与场景选卡，按 608px 栅格、语义色与状态规范设计或实现详情页。"

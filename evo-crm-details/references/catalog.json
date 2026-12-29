@@ -1,0 +1,6405 @@
+{
+  "source": {
+    "file": "EVO Crm",
+    "fileKey": "RMNHODwNkzRvyObMX3RyR4",
+    "page": "草稿勿看",
+    "pageId": "8:2",
+    "name": "组件汇总整理",
+    "id": "3330:42007",
+    "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-42007",
+    "size": [
+      1920,
+      7156
+    ],
+    "defaultCardWidth": 608,
+    "minCardHeight": 62,
+    "gutter": 8,
+    "canvasPadding": 40,
+    "colorProfile": "DISPLAY_P3",
+    "date": "2026-12-29",
+    "cardCount": 62,
+    "sectionCount": 15
+  },
+  "sections": [
+    {
+      "section": 1,
+      "id": "3330:42020",
+      "name": "01  通用容器",
+      "width": 1840,
+      "height": 308,
+      "cards": [
+        "container-basic",
+        "container-action",
+        "strip-quote",
+        "strip-activity",
+        "strip-customer"
+      ]
+    },
+    {
+      "section": 2,
+      "id": "3330:42030",
+      "name": "02  信息描述",
+      "width": 1840,
+      "height": 320,
+      "cards": [
+        "info-single",
+        "info-double",
+        "info-grouped"
+      ]
+    },
+    {
+      "section": 3,
+      "id": "3330:42040",
+      "name": "03  指标统计",
+      "width": 1840,
+      "height": 248,
+      "cards": [
+        "metric-single",
+        "metric-multi",
+        "metric-target"
+      ]
+    },
+    {
+      "section": 4,
+      "id": "3330:42050",
+      "name": "04  数据列表",
+      "width": 1840,
+      "height": 340,
+      "cards": [
+        "list-members",
+        "list-files",
+        "list-compare"
+      ]
+    },
+    {
+      "section": 5,
+      "id": "3330:43691",
+      "name": "05  数据表格",
+      "width": 1840,
+      "height": 376,
+      "cards": [
+        "table-detail",
+        "table-grouped",
+        "table-tree"
+      ]
+    },
+    {
+      "section": 6,
+      "id": "3330:42060",
+      "name": "06  时间记录",
+      "width": 1840,
+      "height": 348,
+      "cards": [
+        "timeline-comm",
+        "timeline-feed",
+        "timeline-audit"
+      ]
+    },
+    {
+      "section": 7,
+      "id": "3330:42070",
+      "name": "07  进度流程",
+      "width": 1840,
+      "height": 256,
+      "cards": [
+        "progress-stages",
+        "progress-milestones",
+        "progress-installments"
+      ]
+    },
+    {
+      "section": 8,
+      "id": "3330:42080",
+      "name": "08  分析图表",
+      "width": 1840,
+      "height": 340,
+      "cards": [
+        "chart-trend",
+        "chart-share",
+        "chart-assess"
+      ]
+    },
+    {
+      "section": 9,
+      "id": "3330:42090",
+      "name": "09  关系结构",
+      "width": 1840,
+      "height": 360,
+      "cards": [
+        "rel-decision",
+        "rel-group",
+        "rel-upstream"
+      ]
+    },
+    {
+      "section": 10,
+      "id": "3330:42100",
+      "name": "10  任务处理",
+      "width": 1840,
+      "height": 376,
+      "cards": [
+        "task-todo",
+        "task-approval",
+        "task-risk"
+      ]
+    },
+    {
+      "section": 11,
+      "id": "3330:42110",
+      "name": "11  智能洞察",
+      "width": 1840,
+      "height": 238,
+      "cards": [
+        "ai-followup",
+        "ai-judgment",
+        "ai-alert"
+      ]
+    },
+    {
+      "section": 12,
+      "id": "3330:42120",
+      "name": "12  专业业务组件",
+      "width": 1840,
+      "height": 808,
+      "cards": [
+        "biz-sandbox",
+        "biz-station",
+        "biz-map",
+        "biz-preview",
+        "biz-diff",
+        "biz-docs"
+      ]
+    },
+    {
+      "section": 13,
+      "id": "3330:42128",
+      "name": "13  组件状态",
+      "width": 1840,
+      "height": 806,
+      "cards": [
+        "state-normal",
+        "state-loading",
+        "state-empty",
+        "state-no-match",
+        "state-error",
+        "state-no-permission",
+        "state-first-use",
+        "state-anomaly",
+        "state-editing",
+        "state-submitting",
+        "state-success",
+        "state-ai-unavailable"
+      ]
+    },
+    {
+      "section": 14,
+      "id": "3330:42156",
+      "name": "14  复合业务卡片",
+      "width": 1840,
+      "height": 444,
+      "cards": [
+        "composite-activity",
+        "composite-finance",
+        "composite-collection"
+      ]
+    },
+    {
+      "section": 15,
+      "id": "3330:42007",
+      "name": "15  基础档案与关联图谱",
+      "width": 1840,
+      "height": 992,
+      "cards": [
+        "profile-archive",
+        "graph-flat",
+        "graph-hex-iso",
+        "graph-porcelain",
+        "graph-radial",
+        "graph-liquid-3d"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "3330:43925",
+      "slug": "container-basic",
+      "section": 1,
+      "category": "通用容器",
+      "label": "基础展示",
+      "aliases": [
+        "通用容器",
+        "基础卡片",
+        "基础展示",
+        "关键物料",
+        "状态条目列表",
+        "basic container"
+      ],
+      "intent": "在详情页中展示一组带状态标签的常规业务条目，无复杂头部操作。",
+      "fields": "卡片标题、条目名称与说明、右侧状态徽标（正常/风险/待办）",
+      "visual": "白底 18px 圆角卡片，内嵌 3 条浅灰圆角行项，右侧胶囊区分警示橙与健康绿。",
+      "check": "默认宽 608px、高 232px；条目超过 3 条可纵向撑高或加头部「查看全部」。",
+      "parts": [
+        {
+          "role": "关键物料",
+          "id": "3330:42169",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "图标 / ArrowUpRight",
+          "id": "3330:42170",
+          "type": "FRAME",
+          "size": [
+            18,
+            18
+          ]
+        },
+        {
+          "role": "物料1_伺服主轴",
+          "id": "3330:42173",
+          "type": "FRAME",
+          "size": [
+            564,
+            42
+          ]
+        },
+        {
+          "role": "物料2_PLC控制柜",
+          "id": "3330:42178",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "物料3_高精度导轨",
+          "id": "3330:42182",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/通用容器/基础展示",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43925",
+      "size": [
+        608,
+        232
+      ],
+      "radius": 18,
+      "preview": "assets/previews/container-basic.png",
+      "layers": "assets/layers/container-basic.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 9,
+        "TEXT": 7,
+        "VECTOR": 2
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43926",
+      "slug": "container-action",
+      "section": 1,
+      "category": "通用容器",
+      "label": "带操作栏",
+      "aliases": [
+        "带操作栏",
+        "操作栏容器",
+        "快捷录入",
+        "互动录入",
+        "action container"
+      ],
+      "intent": "需要头部标题+数量角标+主次操作按钮，并在卡内集成快捷录入或工具栏。",
+      "fields": "标题、记录总数、主/次操作按钮、快捷输入占位、分类/对象/时间筛选胶囊与提交按钮",
+      "visual": "头部左标题+计数灰标、右主次按钮；主体浅灰输入面板配底部工具栏和蓝底主按钮。",
+      "check": "保留主按钮单一聚焦蓝 #363DFF；工具栏操作项过多时优先折叠次要选项。",
+      "parts": [
+        {
+          "role": "互动记录 / 标题与操作",
+          "id": "3330:42187",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        },
+        {
+          "role": "新增互动 · 直接记录",
+          "id": "3330:42210",
+          "type": "FRAME",
+          "size": [
+            564,
+            100
+          ]
+        },
+        {
+          "role": "近 30 天互动频率",
+          "id": "3330:42249",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/通用容器/带操作栏",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43926",
+      "size": [
+        608,
+        232
+      ],
+      "radius": 18,
+      "preview": "assets/previews/container-action.png",
+      "layers": "assets/layers/container-action.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 27,
+        "TEXT": 13,
+        "VECTOR": 25,
+        "RECTANGLE": 32,
+        "GROUP": 1,
+        "ELLIPSE": 1
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43927",
+      "slug": "strip-quote",
+      "section": 1,
+      "category": "通用容器",
+      "label": "最小高度 · 产品方案与报价单",
+      "aliases": [
+        "最小高度",
+        "摘要条",
+        "折叠卡片",
+        "单行入口",
+        "产品方案",
+        "报价单入口",
+        "min height"
+      ],
+      "intent": "详情页中作为默认折叠/摘要入口条展示子模块核心状态，点击展开或跳转。",
+      "fields": "模块名称、右侧单行摘要文案（方案版本与审批进度）、右侧跳转箭头",
+      "visual": "608 × 62 px 紧凑单行白卡，圆角 16px，左右两端对齐，单行高密度信息。",
+      "check": "严格守住最小高度 62px；摘要控制在 1 行内，避免换行撑破条状节奏。",
+      "parts": [
+        {
+          "role": "l",
+          "id": "3330:42286",
+          "type": "FRAME",
+          "size": [
+            144,
+            24
+          ]
+        },
+        {
+          "role": "r",
+          "id": "3330:42288",
+          "type": "FRAME",
+          "size": [
+            192,
+            18
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/通用容器/最小高度/产品方案与报价单",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43927",
+      "size": [
+        608,
+        62
+      ],
+      "radius": 16,
+      "preview": "assets/previews/strip-quote.png",
+      "layers": "assets/layers/strip-quote.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 4,
+        "TEXT": 2,
+        "VECTOR": 1
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43928",
+      "slug": "strip-activity",
+      "section": 1,
+      "category": "通用容器",
+      "label": "最小高度 · 全部商机跟进记录",
+      "aliases": [
+        "最小高度",
+        "跟进记录入口",
+        "商机跟进",
+        "摘要入口",
+        "折叠条"
+      ],
+      "intent": "折叠展示历史记录总数及最近一条关键跟进时间，适合次要或可展开模块。",
+      "fields": "模块名称、总条数 + 最近一条跟进摘要、右侧展开/跳转箭头",
+      "visual": "608 × 62 px 紧凑摘要条，16px 圆角，次文灰 #626874 弱化辅助信息。",
+      "check": "无记录时摘要改为「暂无记录」，保留入口可点击新增。",
+      "parts": [
+        {
+          "role": "l",
+          "id": "3330:42293",
+          "type": "FRAME",
+          "size": [
+            144,
+            24
+          ]
+        },
+        {
+          "role": "r",
+          "id": "3330:42295",
+          "type": "FRAME",
+          "size": [
+            223,
+            18
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/通用容器/最小高度/全部商机跟进记录",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43928",
+      "size": [
+        608,
+        62
+      ],
+      "radius": 16,
+      "preview": "assets/previews/strip-activity.png",
+      "layers": "assets/layers/strip-activity.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 4,
+        "TEXT": 2,
+        "VECTOR": 1
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43929",
+      "slug": "strip-customer",
+      "section": 1,
+      "category": "通用容器",
+      "label": "最小高度 · 所属客户",
+      "aliases": [
+        "最小高度",
+        "所属客户",
+        "关联主体条",
+        "客户摘要条"
+      ],
+      "intent": "在商机/订单/合同详情页顶部或侧栏轻量化挂接所属客户及核心评级摘要。",
+      "fields": "所属客户主体名称、年度潜力与信用评级摘要、跳转箭头",
+      "visual": "608 × 62 px 单行主体关联卡，标题直接包含客户名，右侧展示潜力与信用等级。",
+      "check": "客户名过长时做单行省略，确保右侧核心评级与箭头不被挤压。",
+      "parts": [
+        {
+          "role": "l",
+          "id": "3330:42300",
+          "type": "FRAME",
+          "size": [
+            219,
+            24
+          ]
+        },
+        {
+          "role": "r",
+          "id": "3330:42302",
+          "type": "FRAME",
+          "size": [
+            205,
+            18
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/通用容器/最小高度/所属客户",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43929",
+      "size": [
+        608,
+        62
+      ],
+      "radius": 16,
+      "preview": "assets/previews/strip-customer.png",
+      "layers": "assets/layers/strip-customer.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 4,
+        "TEXT": 2,
+        "VECTOR": 1
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43930",
+      "slug": "info-single",
+      "section": 2,
+      "category": "信息描述",
+      "label": "单列字段",
+      "aliases": [
+        "单列字段",
+        "开票资料",
+        "详情字段",
+        "键值对",
+        "descriptions single"
+      ],
+      "intent": "展示字段值较长（抬头、税号、开户行、地址）且需要逐行核对的资料信息。",
+      "fields": "卡片标题、编辑入口、4–6 组「左标签 + 右值」单列字段",
+      "visual": "608 × 244 px，内置 #F8F9FC 浅灰面板（圆角 12px），左定宽标签对齐右侧长文本。",
+      "check": "适合税号、账号、地址等容易折行的长字段；保持等宽数字对齐便于核对。",
+      "parts": [
+        {
+          "role": "开票资料",
+          "id": "3330:42307",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "编辑",
+          "id": "3330:42308",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "开票抬头信息框",
+          "id": "3330:42309",
+          "type": "FRAME",
+          "size": [
+            564,
+            164
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/信息描述/单列字段",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43930",
+      "size": [
+        608,
+        244
+      ],
+      "radius": 18,
+      "preview": "assets/previews/info-single.png",
+      "layers": "assets/layers/info-single.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 14
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43931",
+      "slug": "info-double",
+      "section": 2,
+      "category": "信息描述",
+      "label": "双列字段",
+      "aliases": [
+        "双列字段",
+        "商机信息",
+        "双列属性",
+        "基本信息",
+        "descriptions double"
+      ],
+      "intent": "在紧凑高度内展示 6–10 项中短长度结构化业务属性（负责人、阶段、金额、日期等）。",
+      "fields": "卡片标题、编辑按钮、双列成对的「属性名 + 属性值」网格",
+      "visual": "608 × 244 px，内嵌 #F8F9FC 圆角面板，左右两栏对称排版，信息密度均衡。",
+      "check": "每项值控制在 1 行以内；超长地址或备注应改用单列字段或跨列展示。",
+      "parts": [
+        {
+          "role": "商机信息",
+          "id": "3330:42323",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "编辑",
+          "id": "3330:42324",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "商机字段",
+          "id": "3330:42325",
+          "type": "FRAME",
+          "size": [
+            564,
+            164
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/信息描述/双列字段",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43931",
+      "size": [
+        608,
+        244
+      ],
+      "radius": 18,
+      "preview": "assets/previews/info-double.png",
+      "layers": "assets/layers/info-double.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 18
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43932",
+      "slug": "info-grouped",
+      "section": 2,
+      "category": "信息描述",
+      "label": "分组字段",
+      "aliases": [
+        "分组字段",
+        "联系人档案",
+        "人物摘要",
+        "头卡加字段",
+        "descriptions grouped"
+      ],
+      "intent": "需要「主体摘要头卡 + 下方多列联系/属性字段」的两段式信息结构。",
+      "fields": "主体头像/姓名、角色与态度胶囊标签、职责描述、下方双列联系字段（手机/邮箱/汇报对象/联系偏好）",
+      "visual": "608 × 244 px，上方浅灰人物头卡带圆头像和状态徽标，下方双列字段清晰分层。",
+      "check": "区分主身份标签与态度标签色阶（如支持绿/中立灰/反对橙）。",
+      "parts": [
+        {
+          "role": "联系人档案",
+          "id": "3330:42343",
+          "type": "TEXT",
+          "size": [
+            90,
+            24
+          ]
+        },
+        {
+          "role": "编辑",
+          "id": "3330:42344",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "头像 · 林",
+          "id": "3330:42345",
+          "type": "FRAME",
+          "size": [
+            36,
+            36
+          ]
+        },
+        {
+          "role": "名称与标签",
+          "id": "3330:42347",
+          "type": "FRAME",
+          "size": [
+            149,
+            22
+          ]
+        },
+        {
+          "role": "设备部 · 技术主管 · 负责安装条件与技术验收",
+          "id": "3330:42354",
+          "type": "TEXT",
+          "size": [
+            244,
+            16
+          ]
+        },
+        {
+          "role": "拨打电话",
+          "id": "3330:42355",
+          "type": "FRAME",
+          "size": [
+            30,
+            30
+          ]
+        },
+        {
+          "role": "发送邮件",
+          "id": "3330:42358",
+          "type": "FRAME",
+          "size": [
+            30,
+            30
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42362",
+          "type": "FRAME",
+          "size": [
+            564,
+            1
+          ]
+        },
+        {
+          "role": "手机",
+          "id": "3330:42363",
+          "type": "TEXT",
+          "size": [
+            28,
+            20
+          ]
+        },
+        {
+          "role": "138-5742-8910",
+          "id": "3330:42364",
+          "type": "TEXT",
+          "size": [
+            104,
+            20
+          ]
+        },
+        {
+          "role": "汇报对象",
+          "id": "3330:42365",
+          "type": "TEXT",
+          "size": [
+            56,
+            20
+          ]
+        },
+        {
+          "role": "许峥",
+          "id": "3330:42366",
+          "type": "TEXT",
+          "size": [
+            28,
+            20
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/信息描述/分组字段",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43932",
+      "size": [
+        608,
+        244
+      ],
+      "radius": 18,
+      "preview": "assets/previews/info-grouped.png",
+      "layers": "assets/layers/info-grouped.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 11,
+        "TEXT": 15,
+        "VECTOR": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43933",
+      "slug": "metric-single",
+      "section": 3,
+      "category": "指标统计",
+      "label": "单指标与趋势",
+      "aliases": [
+        "单指标",
+        "指标趋势",
+        "预计签约金额",
+        "大数字卡",
+        "kpi single"
+      ],
+      "intent": "突出展示详情页中单个核心金额或数值及其环比变化与上期基线。",
+      "fields": "指标名、时间口径、核心主值、环比变化胶囊、上期基准值",
+      "visual": "608 × 172 px，30px 加粗主值配浅底趋势胶囊，底部弱化展示上期对照金额。",
+      "check": "必须明确时间窗（如「本季度」）与对比基期，正向增长用绿、负向异常用橙。",
+      "parts": [
+        {
+          "role": "预计签约金额",
+          "id": "3330:42372",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "本季度",
+          "id": "3330:42373",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "¥1,260,000",
+          "id": "3330:42374",
+          "type": "TEXT",
+          "size": [
+            166,
+            44
+          ]
+        },
+        {
+          "role": "较上季 +12%",
+          "id": "3330:42375",
+          "type": "FRAME",
+          "size": [
+            106,
+            24
+          ]
+        },
+        {
+          "role": "上季度 ¥1,125,000",
+          "id": "3330:42377",
+          "type": "TEXT",
+          "size": [
+            121,
+            20
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/指标统计/单指标与趋势",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43933",
+      "size": [
+        608,
+        172
+      ],
+      "radius": 18,
+      "preview": "assets/previews/metric-single.png",
+      "layers": "assets/layers/metric-single.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 5
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43934",
+      "slug": "metric-multi",
+      "section": 3,
+      "category": "指标统计",
+      "label": "多指标并列",
+      "aliases": [
+        "多指标",
+        "多指标并列",
+        "方案报价对比",
+        "三栏指标",
+        "kpi multi"
+      ],
+      "intent": "在一张卡内横向并排比较 2–3 个方案、版本或同级核心指标及附带毛利/状态。",
+      "fields": "卡片标题、跳转图标、3 栏子卡（方案名与状态、主金额、毛利额与毛利率）",
+      "visual": "608 × 172 px，3 等分浅灰圆角子卡，主推/待特批项用蓝底 #F0F2FF 与品牌蓝数字突出。",
+      "check": "只高亮 1 个主推或当前焦点方案，避免三栏同时高饱和抢视觉中心。",
+      "parts": [
+        {
+          "role": "方案报价对比",
+          "id": "3330:42379",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "图标 / ArrowUpRight",
+          "id": "3330:42380",
+          "type": "FRAME",
+          "size": [
+            18,
+            18
+          ]
+        },
+        {
+          "role": "三种报价的毛利对比",
+          "id": "3330:42383",
+          "type": "FRAME",
+          "size": [
+            564,
+            78
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/指标统计/多指标并列",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43934",
+      "size": [
+        608,
+        172
+      ],
+      "radius": 18,
+      "preview": "assets/previews/metric-multi.png",
+      "layers": "assets/layers/metric-multi.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 6,
+        "TEXT": 10,
+        "VECTOR": 2
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43935",
+      "slug": "metric-target",
+      "section": 3,
+      "category": "指标统计",
+      "label": "目标达成",
+      "aliases": [
+        "目标达成",
+        "本季度回款",
+        "进度条指标",
+        "达成率",
+        "kpi target"
+      ],
+      "intent": "展示单个金额实绩相对于目标总额的达成进度、百分比及剩余差额。",
+      "fields": "指标名、明细入口、实绩金额、目标总额、完成百分比、单条进度条与差额说明",
+      "visual": "608 × 172 px，主金额与目标同行排版，右对齐聚焦蓝百分比，下方通栏圆角进度条。",
+      "check": "超过 100% 时进度条封顶显示 100% 宽度，文字如实显示超额百分比与超额金额。",
+      "parts": [
+        {
+          "role": "本季度回款",
+          "id": "3330:42397",
+          "type": "TEXT",
+          "size": [
+            90,
+            24
+          ]
+        },
+        {
+          "role": "查看明细",
+          "id": "3330:42398",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "¥1,872,000",
+          "id": "3330:42399",
+          "type": "TEXT",
+          "size": [
+            144,
+            40
+          ]
+        },
+        {
+          "role": "/ 目标 ¥2,400,000",
+          "id": "3330:42400",
+          "type": "TEXT",
+          "size": [
+            124,
+            20
+          ]
+        },
+        {
+          "role": "78%",
+          "id": "3330:42401",
+          "type": "TEXT",
+          "size": [
+            88,
+            30
+          ]
+        },
+        {
+          "role": "进度",
+          "id": "3330:42402",
+          "type": "FRAME",
+          "size": [
+            564,
+            8
+          ]
+        },
+        {
+          "role": "距目标还差 ¥528,000",
+          "id": "3330:42404",
+          "type": "TEXT",
+          "size": [
+            128,
+            18
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/指标统计/目标达成",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43935",
+      "size": [
+        608,
+        172
+      ],
+      "radius": 18,
+      "preview": "assets/previews/metric-target.png",
+      "layers": "assets/layers/metric-target.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 3,
+        "TEXT": 6
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43936",
+      "slug": "list-members",
+      "section": 4,
+      "category": "数据列表",
+      "label": "成员列表",
+      "aliases": [
+        "成员列表",
+        "项目团队",
+        "协同成员",
+        "团队列表",
+        "member list"
+      ],
+      "intent": "展示项目或商机的内部协同团队、分工角色、当前状态及最新跟进内容。",
+      "fields": "标题、成员总数、快捷协同入口（如发起群聊）、成员头像/姓名角色/状态胶囊/单行最新动态",
+      "visual": "608 × 264 px，3 条圆角成员行，左侧彩色首字头像，状态胶囊右对齐，底部单行说明。",
+      "check": "最多首屏展示 3 人，超出由头部数字提示并支持展开或弹窗查看全部。",
+      "parts": [
+        {
+          "role": "项目团队与协同",
+          "id": "3330:42406",
+          "type": "TEXT",
+          "size": [
+            126,
+            24
+          ]
+        },
+        {
+          "role": "3",
+          "id": "3330:42407",
+          "type": "TEXT",
+          "size": [
+            9,
+            20
+          ]
+        },
+        {
+          "role": "发起群聊",
+          "id": "3330:42408",
+          "type": "TEXT",
+          "size": [
+            96,
+            18
+          ]
+        },
+        {
+          "role": "av_shen",
+          "id": "3330:42409",
+          "type": "FRAME",
+          "size": [
+            36,
+            36
+          ]
+        },
+        {
+          "role": "沈嘉宁 · 销售负责人",
+          "id": "3330:42411",
+          "type": "TEXT",
+          "size": [
+            129,
+            20
+          ]
+        },
+        {
+          "role": "销售 · 跟进中",
+          "id": "3330:42412",
+          "type": "FRAME",
+          "size": [
+            47,
+            20
+          ]
+        },
+        {
+          "role": "今天 17:00 前跟进审批，排期确认且获批后再向唐文博发送两版报价。",
+          "id": "3330:42414",
+          "type": "TEXT",
+          "size": [
+            405,
+            18
+          ]
+        },
+        {
+          "role": "td1",
+          "id": "3330:42415",
+          "type": "FRAME",
+          "size": [
+            522,
+            1
+          ]
+        },
+        {
+          "role": "av_zhou",
+          "id": "3330:42416",
+          "type": "FRAME",
+          "size": [
+            36,
+            36
+          ]
+        },
+        {
+          "role": "周明轩 · 售前工程师",
+          "id": "3330:42418",
+          "type": "TEXT",
+          "size": [
+            129,
+            20
+          ]
+        },
+        {
+          "role": "售前 · 待补充",
+          "id": "3330:42419",
+          "type": "FRAME",
+          "size": [
+            47,
+            20
+          ]
+        },
+        {
+          "role": "补充不同电芯型号的换型时间，协助沈嘉宁确认技术签字人。",
+          "id": "3330:42421",
+          "type": "TEXT",
+          "size": [
+            351,
+            18
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/数据列表/成员列表",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43936",
+      "size": [
+        608,
+        264
+      ],
+      "radius": 18,
+      "preview": "assets/previews/list-members.png",
+      "layers": "assets/layers/list-members.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 9,
+        "TEXT": 15
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43937",
+      "slug": "list-files",
+      "section": 4,
+      "category": "数据列表",
+      "label": "文件列表",
+      "aliases": [
+        "文件列表",
+        "相关资料",
+        "附件列表",
+        "文档列表",
+        "file list"
+      ],
+      "intent": "管理详情页挂接的报价单、勘查记录、技术方案等业务文档，支持上传、预览和下载。",
+      "fields": "标题、上传入口、文件格式徽标（XLS/PDF）、文件名、版本状态胶囊、更新时间与上传人、预览/下载图标",
+      "visual": "608 × 264 px，左侧按文件类型区分色块徽标（绿 XLS / 红 PDF），右侧双图标操作。",
+      "check": "文件名过长时单行截断保留扩展名；无文件时切换至 `state-empty`。",
+      "parts": [
+        {
+          "role": "相关资料",
+          "id": "3330:42430",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "上传资料",
+          "id": "3330:42431",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "电芯检测线双方案报价单 V3.xlsx",
+          "id": "3330:42432",
+          "type": "FRAME",
+          "size": [
+            564,
+            54
+          ]
+        },
+        {
+          "role": "分隔",
+          "id": "3330:42459",
+          "type": "FRAME",
+          "size": [
+            513,
+            1
+          ]
+        },
+        {
+          "role": "现场勘查记录.pdf",
+          "id": "3330:42460",
+          "type": "FRAME",
+          "size": [
+            564,
+            54
+          ]
+        },
+        {
+          "role": "分隔",
+          "id": "3330:42483",
+          "type": "FRAME",
+          "size": [
+            513,
+            1
+          ]
+        },
+        {
+          "role": "电芯检测方案 V2.pdf",
+          "id": "3330:42484",
+          "type": "FRAME",
+          "size": [
+            564,
+            54
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/数据列表/文件列表",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43937",
+      "size": [
+        608,
+        264
+      ],
+      "radius": 18,
+      "preview": "assets/previews/list-files.png",
+      "layers": "assets/layers/list-files.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 28,
+        "TEXT": 12,
+        "VECTOR": 35,
+        "INSTANCE": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43938",
+      "slug": "list-compare",
+      "section": 4,
+      "category": "数据列表",
+      "label": "对比表格",
+      "aliases": [
+        "对比表格",
+        "竞品对比",
+        "矩阵对比",
+        "comparison table"
+      ],
+      "intent": "围绕 3–5 个关键决策维度横向对比我方与竞品的优劣势（周期、报价、精度、资质等）。",
+      "fields": "卡片标题、维度列（含「关键」高亮标）、我方列、2 个竞品列及各维度对比值",
+      "visual": "608 × 264 px，我方列采用蓝字与浅蓝底高亮，关键维度配红色/橙色重点标。",
+      "check": "对比列控制在 3–4 列以内以适配 608px 宽度，避免横向滚动。",
+      "parts": [
+        {
+          "role": "竞品对比",
+          "id": "3330:42508",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "图标 / ArrowUpRight",
+          "id": "3330:42509",
+          "type": "FRAME",
+          "size": [
+            18,
+            18
+          ]
+        },
+        {
+          "role": "竞争对比矩阵",
+          "id": "3330:42512",
+          "type": "FRAME",
+          "size": [
+            500,
+            192
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/数据列表/对比表格",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43938",
+      "size": [
+        608,
+        264
+      ],
+      "radius": 18,
+      "preview": "assets/previews/list-compare.png",
+      "layers": "assets/layers/list-compare.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 10,
+        "TEXT": 22,
+        "VECTOR": 2
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43922",
+      "slug": "table-detail",
+      "section": 5,
+      "category": "数据表格",
+      "label": "明细表",
+      "aliases": [
+        "明细表",
+        "报价明细",
+        "标准表格",
+        "清单表",
+        "detail table"
+      ],
+      "intent": "展示产品报价、订单行项等带数量、单价、小计及底部合计的标准数据明细。",
+      "fields": "标题、原单入口、表头（名称/数量/单价/小计）、4 行数据及底部汇总合计行",
+      "visual": "608 × 300 px，表头浅灰弱化，数值列右对齐，底部蓝字加粗合计金额。",
+      "check": "注意本组 3 张表格组件的外层 COMPONENT 直接承载白底与 18px 圆角；金额统一千分位与对齐。",
+      "parts": [
+        {
+          "role": "报价明细",
+          "id": "3330:43708",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "查看报价单",
+          "id": "3330:43709",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "表头",
+          "id": "3330:43710",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        },
+        {
+          "role": "视觉检测主机",
+          "id": "3330:43715",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "高精度工业相机",
+          "id": "3330:43721",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "缺陷检测软件",
+          "id": "3330:43727",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "安装调试服务",
+          "id": "3330:43733",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "合计",
+          "id": "3330:43739",
+          "type": "TEXT",
+          "size": [
+            28,
+            20
+          ]
+        },
+        {
+          "role": "¥1,260,000",
+          "id": "3330:43740",
+          "type": "TEXT",
+          "size": [
+            254,
+            24
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/数据表格/明细表",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43922",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/table-detail.png",
+      "layers": "assets/layers/table-detail.json",
+      "counts": {
+        "COMPONENT": 1,
+        "TEXT": 24,
+        "FRAME": 9
+      }
+    },
+    {
+      "id": "3330:43923",
+      "slug": "table-grouped",
+      "section": 5,
+      "category": "数据表格",
+      "label": "分组表",
+      "aliases": [
+        "分组表",
+        "分期回款",
+        "分组汇总表",
+        "grouped table"
+      ],
+      "intent": "按状态或分类对明细行分组（如「已回款 / 待回款」），每组显示分组小计。",
+      "fields": "标题、流水入口、表头（节点/计划日期/金额/状态）、分组头与小计金额、组内明细行",
+      "visual": "608 × 300 px，分组标题行带浅灰底与小计金额，组内明细缩进清晰，状态文字分色。",
+      "check": "分组小计必须等于组内各明细金额之和，避免示例数据与汇总口径不一致。",
+      "parts": [
+        {
+          "role": "分期回款",
+          "id": "3330:43742",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "查看流水",
+          "id": "3330:43743",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "表头",
+          "id": "3330:43744",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        },
+        {
+          "role": "已回款",
+          "id": "3330:43749",
+          "type": "FRAME",
+          "size": [
+            564,
+            28
+          ]
+        },
+        {
+          "role": "待回款",
+          "id": "3330:43754",
+          "type": "FRAME",
+          "size": [
+            564,
+            28
+          ]
+        },
+        {
+          "role": "预付款 · 30%",
+          "id": "3330:43759",
+          "type": "FRAME",
+          "size": [
+            564,
+            34
+          ]
+        },
+        {
+          "role": "齐套款 · 10%",
+          "id": "3330:43764",
+          "type": "FRAME",
+          "size": [
+            564,
+            34
+          ]
+        },
+        {
+          "role": "发货款 · 30%",
+          "id": "3330:43769",
+          "type": "FRAME",
+          "size": [
+            564,
+            34
+          ]
+        },
+        {
+          "role": "验收款 · 30%",
+          "id": "3330:43774",
+          "type": "FRAME",
+          "size": [
+            564,
+            34
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/数据表格/分组表",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43923",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/table-grouped.png",
+      "layers": "assets/layers/table-grouped.json",
+      "counts": {
+        "COMPONENT": 1,
+        "TEXT": 26,
+        "FRAME": 9,
+        "VECTOR": 2
+      }
+    },
+    {
+      "id": "3330:43924",
+      "slug": "table-tree",
+      "section": 5,
+      "category": "数据表格",
+      "label": "树形表",
+      "aliases": [
+        "树形表",
+        "物料清单",
+        "BOM",
+        "层级表格",
+        "tree table"
+      ],
+      "intent": "展示存在父子从属关系的 BOM 物料、组织或任务层级，并支持展开/收起。",
+      "fields": "标题、展开全部按钮、表头（名称/编码/数量/状态）、父节点折叠箭头与缩进子节点",
+      "visual": "608 × 300 px，父项加粗带展开三角图标，子项左侧缩进对齐，状态列颜色区分齐套/缺料。",
+      "check": "树形层级在 608px 卡片内建议不超过 3 级，确保编码和状态列不挤压。",
+      "parts": [
+        {
+          "role": "物料清单",
+          "id": "3330:43780",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "展开全部",
+          "id": "3330:43781",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "表头",
+          "id": "3330:43782",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        },
+        {
+          "role": "视觉检测单元",
+          "id": "3330:43787",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "工业相机",
+          "id": "3330:43795",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "远心镜头",
+          "id": "3330:43803",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "同轴光源",
+          "id": "3330:43811",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "运动控制单元",
+          "id": "3330:43819",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/数据表格/树形表",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43924",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/table-tree.png",
+      "layers": "assets/layers/table-tree.json",
+      "counts": {
+        "COMPONENT": 1,
+        "TEXT": 26,
+        "FRAME": 18,
+        "VECTOR": 2
+      }
+    },
+    {
+      "id": "3330:43939",
+      "slug": "timeline-comm",
+      "section": 6,
+      "category": "时间记录",
+      "label": "沟通时间轴",
+      "aliases": [
+        "沟通时间轴",
+        "互动记录",
+        "跟进记录",
+        "拜访记录",
+        "communication timeline"
+      ],
+      "intent": "按时间倒序沉淀电话、现场拜访、邮件附件等客户沟通记录及关联商机。",
+      "fields": "标题、全部条数入口、沟通方式图标与类型、客户联系人、时间、内容摘要、关联商机标签",
+      "visual": "608 × 272 px，左侧图标轴线连接 3 条沟通记录，首条可附带关联对象胶囊或附件标签。",
+      "check": "保留真实时间格式（今天/昨天/具体日期）；无记录用 `state-empty`，筛选为空用 `state-no-match`。",
+      "parts": [
+        {
+          "role": "互动记录",
+          "id": "3330:42542",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "全部 9 条",
+          "id": "3330:42543",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42544",
+          "type": "FRAME",
+          "size": [
+            1,
+            142
+          ]
+        },
+        {
+          "role": "电话沟通 · 唐文博",
+          "id": "3330:42545",
+          "type": "FRAME",
+          "size": [
+            564,
+            64
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42568",
+          "type": "FRAME",
+          "size": [
+            514,
+            1
+          ]
+        },
+        {
+          "role": "现场拜访 · 韩宁",
+          "id": "3330:42569",
+          "type": "FRAME",
+          "size": [
+            564,
+            64
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42587",
+          "type": "FRAME",
+          "size": [
+            514,
+            1
+          ]
+        },
+        {
+          "role": "邮件往来 · 唐文博",
+          "id": "3330:42588",
+          "type": "FRAME",
+          "size": [
+            564,
+            64
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/时间记录/沟通时间轴",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43939",
+      "size": [
+        608,
+        272
+      ],
+      "radius": 18,
+      "preview": "assets/previews/timeline-comm.png",
+      "layers": "assets/layers/timeline-comm.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 23,
+        "TEXT": 18,
+        "VECTOR": 18,
+        "RECTANGLE": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43940",
+      "slug": "timeline-feed",
+      "section": 6,
+      "category": "时间记录",
+      "label": "业务动态",
+      "aliases": [
+        "业务动态",
+        "关键动态",
+        "里程碑动态",
+        "activity feed"
+      ],
+      "intent": "汇总跨角色的关键业务事件流（比价、勘查、预算确认等），偏管理视角速览。",
+      "fields": "标题、时间窗（近 30 天）、状态彩点、事件主题与相关人、时间、单行关键结论",
+      "visual": "608 × 272 px，左侧彩点+纵向细连线，事件标题加粗，下方单行次文简洁清晰。",
+      "check": "每条动态聚焦「发生了什么 + 影响/下一步」，摘要控制在 1 行或 2 行内。",
+      "parts": [
+        {
+          "role": "关键动态",
+          "id": "3330:42604",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "近 30 天",
+          "id": "3330:42605",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "timeline_bar",
+          "id": "3330:42606",
+          "type": "FRAME",
+          "size": [
+            1,
+            118
+          ]
+        },
+        {
+          "role": "d1",
+          "id": "3330:42607",
+          "type": "FRAME",
+          "size": [
+            8,
+            8
+          ]
+        },
+        {
+          "role": "商务比价 · 唐文博（采购经理）",
+          "id": "3330:42608",
+          "type": "TEXT",
+          "size": [
+            199,
+            20
+          ]
+        },
+        {
+          "role": "今天 14:30",
+          "id": "3330:42609",
+          "type": "TEXT",
+          "size": [
+            80,
+            16
+          ]
+        },
+        {
+          "role": "要求对比两版报价，重点确认能否在 2 月中旬前完成验收。",
+          "id": "3330:42610",
+          "type": "TEXT",
+          "size": [
+            342,
+            18
+          ]
+        },
+        {
+          "role": "d2",
+          "id": "3330:42611",
+          "type": "FRAME",
+          "size": [
+            8,
+            8
+          ]
+        },
+        {
+          "role": "现场勘查 · 韩宁（视觉工程师）",
+          "id": "3330:42612",
+          "type": "TEXT",
+          "size": [
+            199,
+            20
+          ]
+        },
+        {
+          "role": "昨天 10:00",
+          "id": "3330:42613",
+          "type": "TEXT",
+          "size": [
+            80,
+            16
+          ]
+        },
+        {
+          "role": "已确认相机安装位置，需补充不同电芯型号的换型时间。",
+          "id": "3330:42614",
+          "type": "TEXT",
+          "size": [
+            325,
+            18
+          ]
+        },
+        {
+          "role": "d3",
+          "id": "3330:42615",
+          "type": "FRAME",
+          "size": [
+            8,
+            8
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/时间记录/业务动态",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43940",
+      "size": [
+        608,
+        272
+      ],
+      "radius": 18,
+      "preview": "assets/previews/timeline-feed.png",
+      "layers": "assets/layers/timeline-feed.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 5,
+        "TEXT": 11
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43941",
+      "slug": "timeline-audit",
+      "section": 6,
+      "category": "时间记录",
+      "label": "操作日志",
+      "aliases": [
+        "操作日志",
+        "变更记录",
+        "审计日志",
+        "audit log"
+      ],
+      "intent": "高密度记录字段修改、方案版本更新、审批提交等系统操作留痕。",
+      "fields": "标题、成员筛选入口、操作人、动作描述、右侧时间戳（4–5 条紧凑行）",
+      "visual": "608 × 272 px，无多余装饰的高密度单行日志列表，操作人定宽左对齐、时间右对齐。",
+      "check": "仅展示客观事实动作，需要对比字段前后值时改用 `biz-diff`（字段变更对比）。",
+      "parts": [
+        {
+          "role": "变更记录",
+          "id": "3330:42620",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "全部成员",
+          "id": "3330:42621",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "沈嘉宁",
+          "id": "3330:42622",
+          "type": "TEXT",
+          "size": [
+            42,
+            20
+          ]
+        },
+        {
+          "role": "提交加急排产申请",
+          "id": "3330:42623",
+          "type": "TEXT",
+          "size": [
+            112,
+            20
+          ]
+        },
+        {
+          "role": "今天 14:10",
+          "id": "3330:42624",
+          "type": "TEXT",
+          "size": [
+            151,
+            18
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42625",
+          "type": "FRAME",
+          "size": [
+            564,
+            1
+          ]
+        },
+        {
+          "role": "周明轩",
+          "id": "3330:42626",
+          "type": "TEXT",
+          "size": [
+            42,
+            20
+          ]
+        },
+        {
+          "role": "更新检测方案至 V2",
+          "id": "3330:42627",
+          "type": "TEXT",
+          "size": [
+            120,
+            20
+          ]
+        },
+        {
+          "role": "昨天 16:20",
+          "id": "3330:42628",
+          "type": "TEXT",
+          "size": [
+            151,
+            18
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42629",
+          "type": "FRAME",
+          "size": [
+            564,
+            1
+          ]
+        },
+        {
+          "role": "沈嘉宁",
+          "id": "3330:42630",
+          "type": "TEXT",
+          "size": [
+            42,
+            20
+          ]
+        },
+        {
+          "role": "将销售阶段变更为商务谈判",
+          "id": "3330:42631",
+          "type": "TEXT",
+          "size": [
+            168,
+            20
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/时间记录/操作日志",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43941",
+      "size": [
+        608,
+        272
+      ],
+      "radius": 18,
+      "preview": "assets/previews/timeline-audit.png",
+      "layers": "assets/layers/timeline-audit.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 4,
+        "TEXT": 14
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43942",
+      "slug": "progress-stages",
+      "section": 7,
+      "category": "进度流程",
+      "label": "阶段步骤",
+      "aliases": [
+        "阶段步骤",
+        "销售阶段",
+        "步骤条",
+        "流程阶段",
+        "stage stepper"
+      ],
+      "intent": "展示商机/项目在标准线性阶段中的当前位置、停留时长及预计完成节点。",
+      "fields": "标题、更新阶段按钮、5 阶段状态（已完成绿/当前蓝+停留天数/未开始灰）、底部进度提示与预计日期",
+      "visual": "608 × 180 px，横向步骤节点配连接线，当前阶段胶囊高亮并标出停留天数。",
+      "check": "阶段数建议 4–6 步；停留超期时当前阶段徽标可切换为警示橙。",
+      "parts": [
+        {
+          "role": "销售阶段",
+          "id": "3330:42638",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "更新阶段",
+          "id": "3330:42639",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "商机阶段推进条",
+          "id": "3330:42640",
+          "type": "FRAME",
+          "size": [
+            449,
+            32
+          ]
+        },
+        {
+          "role": "商务谈判 · 距决策日",
+          "id": "3330:42664",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/进度流程/阶段步骤",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43942",
+      "size": [
+        608,
+        180
+      ],
+      "radius": 18,
+      "preview": "assets/previews/progress-stages.png",
+      "layers": "assets/layers/progress-stages.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 13,
+        "TEXT": 9,
+        "VECTOR": 8
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43943",
+      "slug": "progress-milestones",
+      "section": 7,
+      "category": "进度流程",
+      "label": "日期里程碑",
+      "aliases": [
+        "日期里程碑",
+        "关键时间节点",
+        "里程碑轴",
+        "date milestones"
+      ],
+      "intent": "以日历日期为主轴，标明比价、决策、签约、交付等关键时间节点与倒计时。",
+      "fields": "标题、距目标倒计时胶囊、4–5 个日期刻度点、节点日期+阶段标签+事件名",
+      "visual": "608 × 180 px，横向进度轴区分已过/当前/未来节点，重点决策日使用珊瑚橙强调。",
+      "check": "节点按时间严格递增排列，倒计时文案与当前日期保持一致。",
+      "parts": [
+        {
+          "role": "关键时间节点",
+          "id": "3330:42668",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "倒计时",
+          "id": "3330:42669",
+          "type": "FRAME",
+          "size": [
+            105,
+            21
+          ]
+        },
+        {
+          "role": "里程碑横轨",
+          "id": "3330:42671",
+          "type": "FRAME",
+          "size": [
+            520,
+            20
+          ]
+        },
+        {
+          "role": "12/25 · 当前",
+          "id": "3330:42678",
+          "type": "TEXT",
+          "size": [
+            96,
+            15
+          ]
+        },
+        {
+          "role": "采购比价",
+          "id": "3330:42679",
+          "type": "TEXT",
+          "size": [
+            96,
+            18
+          ]
+        },
+        {
+          "role": "12/30 · 决策",
+          "id": "3330:42680",
+          "type": "TEXT",
+          "size": [
+            96,
+            15
+          ]
+        },
+        {
+          "role": "方案确认",
+          "id": "3330:42681",
+          "type": "TEXT",
+          "size": [
+            96,
+            18
+          ]
+        },
+        {
+          "role": "01/05 · 签约",
+          "id": "3330:42682",
+          "type": "TEXT",
+          "size": [
+            96,
+            15
+          ]
+        },
+        {
+          "role": "合同审批",
+          "id": "3330:42683",
+          "type": "TEXT",
+          "size": [
+            96,
+            18
+          ]
+        },
+        {
+          "role": "02/15 · 验收",
+          "id": "3330:42684",
+          "type": "TEXT",
+          "size": [
+            96,
+            15
+          ]
+        },
+        {
+          "role": "现场终验",
+          "id": "3330:42685",
+          "type": "TEXT",
+          "size": [
+            96,
+            18
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/进度流程/日期里程碑",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43943",
+      "size": [
+        608,
+        180
+      ],
+      "radius": 18,
+      "preview": "assets/previews/progress-milestones.png",
+      "layers": "assets/layers/progress-milestones.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 3,
+        "TEXT": 10,
+        "VECTOR": 6
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43944",
+      "slug": "progress-installments",
+      "section": 7,
+      "category": "进度流程",
+      "label": "分期进度",
+      "aliases": [
+        "分期进度",
+        "回款进度",
+        "分段进度条",
+        "installment progress"
+      ],
+      "intent": "展示合同多期回款/交付款项的总体比例及每一期金额、到账/逾期状态。",
+      "fields": "标题、总体比例胶囊、分段彩色进度条、4 列分期明细卡（比例名称、金额、状态与日期）",
+      "visual": "608 × 180 px，上方分段进度条与下方 4 栏分期卡颜色一一对应（已到账绿/逾期橙/待收灰）。",
+      "check": "各期比例之和应为 100%，逾期节点优先用珊瑚橙突出提醒。",
+      "parts": [
+        {
+          "role": "回款进度",
+          "id": "3330:42687",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "回款健康标签",
+          "id": "3330:42688",
+          "type": "FRAME",
+          "size": [
+            147,
+            22
+          ]
+        },
+        {
+          "role": "回款进度分段条",
+          "id": "3330:42690",
+          "type": "FRAME",
+          "size": [
+            564,
+            10
+          ]
+        },
+        {
+          "role": "四期里程碑明细条",
+          "id": "3330:42695",
+          "type": "FRAME",
+          "size": [
+            564,
+            62
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/进度流程/分期进度",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43944",
+      "size": [
+        608,
+        180
+      ],
+      "radius": 18,
+      "preview": "assets/previews/progress-installments.png",
+      "layers": "assets/layers/progress-installments.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 16,
+        "TEXT": 14
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43945",
+      "slug": "chart-trend",
+      "section": 8,
+      "category": "分析图表",
+      "label": "趋势分析",
+      "aliases": [
+        "趋势分析",
+        "商机新增趋势",
+        "详情页柱状图",
+        "微型趋势图",
+        "trend chart"
+      ],
+      "intent": "在详情页中以紧凑高度展示近 6 个月单一指标的月度变化与当月焦点值。",
+      "fields": "标题、时间窗、当期大数字与单位、环比胶囊、6 根柱子（末月高亮）及月度标签",
+      "visual": "608 × 264 px，上方 KPI+环比，下方 6 柱极简柱图，末月用聚焦蓝 #363DFF、历史月浅灰蓝。",
+      "check": "柱高按真实数值成比例缩放；需要复杂双轴/预测看板时请协同调用 `evo-crm-charts`。",
+      "parts": [
+        {
+          "role": "商机新增趋势",
+          "id": "3330:42717",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "近 6 个月",
+          "id": "3330:42718",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "48",
+          "id": "3330:42719",
+          "type": "TEXT",
+          "size": [
+            34,
+            40
+          ]
+        },
+        {
+          "role": "个 · 12 月新增",
+          "id": "3330:42720",
+          "type": "TEXT",
+          "size": [
+            85,
+            18
+          ]
+        },
+        {
+          "role": "较上月 +20%",
+          "id": "3330:42721",
+          "type": "FRAME",
+          "size": [
+            130,
+            24
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42723",
+          "type": "FRAME",
+          "size": [
+            564,
+            1
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42724",
+          "type": "FRAME",
+          "size": [
+            564,
+            1
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42725",
+          "type": "FRAME",
+          "size": [
+            564,
+            1
+          ]
+        },
+        {
+          "role": "7 月 · 22 个",
+          "id": "3330:42726",
+          "type": "FRAME",
+          "size": [
+            52,
+            44
+          ]
+        },
+        {
+          "role": "22",
+          "id": "3330:42727",
+          "type": "TEXT",
+          "size": [
+            52,
+            18
+          ]
+        },
+        {
+          "role": "7 月",
+          "id": "3330:42728",
+          "type": "TEXT",
+          "size": [
+            62,
+            18
+          ]
+        },
+        {
+          "role": "8 月 · 32 个",
+          "id": "3330:42729",
+          "type": "FRAME",
+          "size": [
+            52,
+            64
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/分析图表/趋势分析",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43945",
+      "size": [
+        608,
+        264
+      ],
+      "radius": 18,
+      "preview": "assets/previews/chart-trend.png",
+      "layers": "assets/layers/chart-trend.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 11,
+        "TEXT": 17
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43946",
+      "slug": "chart-share",
+      "section": 8,
+      "category": "分析图表",
+      "label": "占比构成",
+      "aliases": [
+        "占比构成",
+        "商机金额分布",
+        "堆叠构成条",
+        "composition chart"
+      ],
+      "intent": "展示总额及 3–4 个核心组成部分的金额与占比（如客户名下各在跟商机分布）。",
+      "fields": "标题、总金额、在跟数量胶囊、通栏多色分段条、下方 3 行构成明细（色点/名称/阶段/金额/占比）",
+      "visual": "608 × 264 px，分段横向条与明细色点严格对应（聚焦蓝/次蓝/浅灰蓝）。",
+      "check": "各明细金额与占比加总应与顶部总额吻合；超出 4 项合并为「其他」。",
+      "parts": [
+        {
+          "role": "商机金额分布",
+          "id": "3330:42745",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "图标 / ArrowUpRight",
+          "id": "3330:42746",
+          "type": "FRAME",
+          "size": [
+            18,
+            18
+          ]
+        },
+        {
+          "role": "总额摘要行",
+          "id": "3330:42749",
+          "type": "FRAME",
+          "size": [
+            564,
+            36
+          ]
+        },
+        {
+          "role": "占比 · 双工位精密装配线 53%",
+          "id": "3330:42755",
+          "type": "RECTANGLE",
+          "size": [
+            296,
+            10
+          ]
+        },
+        {
+          "role": "占比 · 视觉检测系统升级 28%",
+          "id": "3330:42756",
+          "type": "RECTANGLE",
+          "size": [
+            156,
+            10
+          ]
+        },
+        {
+          "role": "占比 · 在线测量工装改造 19%",
+          "id": "3330:42757",
+          "type": "RECTANGLE",
+          "size": [
+            106,
+            10
+          ]
+        },
+        {
+          "role": "商机行 · 双工位精密装配线",
+          "id": "3330:42758",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "商机行 · 视觉检测系统升级",
+          "id": "3330:42767",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        },
+        {
+          "role": "商机行 · 在线测量工装改造",
+          "id": "3330:42776",
+          "type": "FRAME",
+          "size": [
+            564,
+            40
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/分析图表/占比构成",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43946",
+      "size": [
+        608,
+        264
+      ],
+      "radius": 18,
+      "preview": "assets/previews/chart-share.png",
+      "layers": "assets/layers/chart-share.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 17,
+        "TEXT": 16,
+        "VECTOR": 2,
+        "RECTANGLE": 3,
+        "ELLIPSE": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43947",
+      "slug": "chart-assess",
+      "section": 8,
+      "category": "分析图表",
+      "label": "多维评估",
+      "aliases": [
+        "多维评估",
+        "赢单评估",
+        "评分维度",
+        "AI赢率",
+        "multi-dim assessment"
+      ],
+      "intent": "展示综合评分或 AI 预测赢率，并拆解 4 个核心评估维度的分项得分与风险提示。",
+      "fields": "标题、主百分比、较上周变化胶囊、加权金额、4 条横向维度进度条、底部风险/预计日期提示",
+      "visual": "608 × 264 px，主分数大号显示，分项横向条用聚焦蓝、低分薄弱项可直接标出短板。",
+      "check": "必须同时给出分项依据与底栏周期提示，避免只展示无解释的黑盒分数。",
+      "parts": [
+        {
+          "role": "赢单评估",
+          "id": "3330:42786",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "图标 / ArrowUpRight",
+          "id": "3330:42787",
+          "type": "FRAME",
+          "size": [
+            18,
+            18
+          ]
+        },
+        {
+          "role": "70%",
+          "id": "3330:42790",
+          "type": "TEXT",
+          "size": [
+            61,
+            34
+          ]
+        },
+        {
+          "role": "AI 预测赢率",
+          "id": "3330:42791",
+          "type": "TEXT",
+          "size": [
+            68,
+            18
+          ]
+        },
+        {
+          "role": "赢率周变化",
+          "id": "3330:42792",
+          "type": "FRAME",
+          "size": [
+            128,
+            22
+          ]
+        },
+        {
+          "role": "加权商机金额 ¥882,000",
+          "id": "3330:42794",
+          "type": "TEXT",
+          "size": [
+            184,
+            18
+          ]
+        },
+        {
+          "role": "需求与技术匹配",
+          "id": "3330:42795",
+          "type": "TEXT",
+          "size": [
+            91,
+            18
+          ]
+        },
+        {
+          "role": "需求与技术匹配 · 90%",
+          "id": "3330:42796",
+          "type": "FRAME",
+          "size": [
+            394,
+            8
+          ]
+        },
+        {
+          "role": "90%",
+          "id": "3330:42798",
+          "type": "TEXT",
+          "size": [
+            52,
+            18
+          ]
+        },
+        {
+          "role": "预算与立项明确",
+          "id": "3330:42799",
+          "type": "TEXT",
+          "size": [
+            91,
+            18
+          ]
+        },
+        {
+          "role": "预算与立项明确 · 88%",
+          "id": "3330:42800",
+          "type": "FRAME",
+          "size": [
+            394,
+            8
+          ]
+        },
+        {
+          "role": "88%",
+          "id": "3330:42804",
+          "type": "TEXT",
+          "size": [
+            52,
+            18
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/分析图表/多维评估",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43947",
+      "size": [
+        608,
+        264
+      ],
+      "radius": 18,
+      "preview": "assets/previews/chart-assess.png",
+      "layers": "assets/layers/chart-assess.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 12,
+        "TEXT": 13,
+        "VECTOR": 4
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43948",
+      "slug": "rel-decision",
+      "section": 9,
+      "category": "关系结构",
+      "label": "决策关系",
+      "aliases": [
+        "决策关系",
+        "决策链",
+        "关键人",
+        "决策人图谱",
+        "decision chain"
+      ],
+      "intent": "在详情页中直观梳理客户决策链层级（拍板人 → 影响者/评估者）及态度倾向。",
+      "fields": "标题、关键人数、新增联系人按钮、上层决策人节点、下层 3 位关键人卡片（角色/态度/连线）、底部说明",
+      "visual": "608 × 284 px，两层树状连线结构，顶部核心决策人蓝底高亮，下层卡片区分支持/中立/关注点。",
+      "check": "适合 3–6 人紧凑决策链；全实体多域关联请改用 Section 15 的关联图谱方案。",
+      "parts": [
+        {
+          "role": "关键联系人 / 标题与操作",
+          "id": "3330:42815",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        },
+        {
+          "role": "采购参与人 · 按项目角色查看",
+          "id": "3330:42829",
+          "type": "FRAME",
+          "size": [
+            564,
+            190
+          ]
+        },
+        {
+          "role": "关联商机 · 双工位精密装配线",
+          "id": "3330:42880",
+          "type": "FRAME",
+          "size": [
+            104,
+            22
+          ]
+        },
+        {
+          "role": "决策链缺口提醒",
+          "id": "3330:42882",
+          "type": "FRAME",
+          "size": [
+            564,
+            22
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/关系结构/决策关系",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43948",
+      "size": [
+        608,
+        284
+      ],
+      "radius": 18,
+      "preview": "assets/previews/rel-decision.png",
+      "layers": "assets/layers/rel-decision.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 34,
+        "TEXT": 25,
+        "VECTOR": 4,
+        "RECTANGLE": 6,
+        "ELLIPSE": 4
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43949",
+      "slug": "rel-group",
+      "section": 9,
+      "category": "关系结构",
+      "label": "集团层级",
+      "aliases": [
+        "集团层级",
+        "集团成员",
+        "母子公司",
+        "股权结构",
+        "group hierarchy"
+      ],
+      "intent": "展示大客户母公司与旗下全资/控股/参股子公司的层级关系及持股比例。",
+      "fields": "标题、集团关系入口、顶部母公司节点、分支连线、下方 3 个子公司节点（性质与持股百分比）",
+      "visual": "608 × 284 px，居中树状拓扑，母公司用浅蓝底+品牌蓝描边框突出，子公司灰框规整排列。",
+      "check": "子公司超过 3 家时可显示核心 3 家并由右上「集团关系」进入完整图谱。",
+      "parts": [
+        {
+          "role": "集团成员",
+          "id": "3330:42888",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "集团关系",
+          "id": "3330:42889",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "集团关系图",
+          "id": "3330:42890",
+          "type": "FRAME",
+          "size": [
+            564,
+            210
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/关系结构/集团层级",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43949",
+      "size": [
+        608,
+        284
+      ],
+      "radius": 18,
+      "preview": "assets/previews/rel-group.png",
+      "layers": "assets/layers/rel-group.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 11,
+        "TEXT": 9
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43950",
+      "slug": "rel-upstream",
+      "section": 9,
+      "category": "关系结构",
+      "label": "上下游关联",
+      "aliases": [
+        "上下游关联",
+        "业务关联",
+        "单据流转",
+        "upstream downstream"
+      ],
+      "intent": "用左中右三段流向图呈现「客户 → 当前商机 → 下游多版本报价/合同」的业务链路。",
+      "fields": "标题、全部关联入口、上游主体卡、居中当前核心对象高亮卡、下游多单据节点与连线",
+      "visual": "608 × 284 px，三栏横向拓扑，当前详情页对象居中蓝框高亮，清楚表达上下游上下文。",
+      "check": "超过 3 个下游单据时保留主单据并在右上「全部关联」中展开。",
+      "parts": [
+        {
+          "role": "业务关联",
+          "id": "3330:42908",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "全部关联",
+          "id": "3330:42909",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "商机关联图",
+          "id": "3330:42910",
+          "type": "FRAME",
+          "size": [
+            564,
+            210
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/关系结构/上下游关联",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43950",
+      "size": [
+        608,
+        284
+      ],
+      "radius": 18,
+      "preview": "assets/previews/rel-upstream.png",
+      "layers": "assets/layers/rel-upstream.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 10,
+        "TEXT": 10
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43951",
+      "slug": "task-todo",
+      "section": 10,
+      "category": "任务处理",
+      "label": "待办清单",
+      "aliases": [
+        "待办清单",
+        "阶段推进待办",
+        "任务清单",
+        "checklist",
+        "todo list"
+      ],
+      "intent": "管理围绕当前对象的推进任务，支持按状态筛选、勾选完成与到期提醒。",
+      "fields": "标题、完成进度（0/4）、新建待办按钮、筛选胶囊（全部/今天到期/等待审批）、勾选任务行与右侧日期/状态",
+      "visual": "608 × 300 px，筛选胶囊区+4 条可勾选清单行，今日到期用珊瑚橙高亮提醒。",
+      "check": "勾选框必须使用标准矢量图形或圆角框，严禁用 Unicode 字符伪造图标。",
+      "parts": [
+        {
+          "role": "待办事项 / 标题与操作",
+          "id": "3330:42928",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        },
+        {
+          "role": "全部 4",
+          "id": "3330:42942",
+          "type": "FRAME",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "今天到期",
+          "id": "3330:42944",
+          "type": "TEXT",
+          "size": [
+            52,
+            18
+          ]
+        },
+        {
+          "role": "等待审批",
+          "id": "3330:42945",
+          "type": "TEXT",
+          "size": [
+            52,
+            18
+          ]
+        },
+        {
+          "role": "待办 · 加急排产特批",
+          "id": "3330:42946",
+          "type": "FRAME",
+          "size": [
+            564,
+            46
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42952",
+          "type": "RECTANGLE",
+          "size": [
+            534,
+            1
+          ]
+        },
+        {
+          "role": "待办 · 获批后发送报价",
+          "id": "3330:42953",
+          "type": "FRAME",
+          "size": [
+            564,
+            46
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42958",
+          "type": "RECTANGLE",
+          "size": [
+            534,
+            1
+          ]
+        },
+        {
+          "role": "待办 · 引荐技术签字人",
+          "id": "3330:42959",
+          "type": "FRAME",
+          "size": [
+            564,
+            46
+          ]
+        },
+        {
+          "role": "分隔线",
+          "id": "3330:42964",
+          "type": "RECTANGLE",
+          "size": [
+            534,
+            1
+          ]
+        },
+        {
+          "role": "待办 · 确认现场试机",
+          "id": "3330:42965",
+          "type": "FRAME",
+          "size": [
+            564,
+            46
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/任务处理/待办清单",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43951",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/task-todo.png",
+      "layers": "assets/layers/task-todo.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 17,
+        "TEXT": 14,
+        "VECTOR": 4,
+        "RECTANGLE": 8
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43952",
+      "slug": "task-approval",
+      "section": 10,
+      "category": "任务处理",
+      "label": "审批决策",
+      "aliases": [
+        "审批决策",
+        "待我审批",
+        "快捷审批",
+        "approval card"
+      ],
+      "intent": "面向管理者在详情页内直接审阅特批/让价申请的核心影响并一键批准或驳回。",
+      "fields": "标题、待审批数、日期提示、2 条审批事项卡（紧急红点、标题、影响金额胶囊、申请说明、主次操作按钮）",
+      "visual": "608 × 300 px，每条审批块自带黑底主按钮（批准）与灰底次按钮（查看/驳回），决策信息前置。",
+      "check": "审批卡必须显式列出金额/毛利/交期影响，避免盲审；提交后可衔接 `state-submitting` / `state-success`。",
+      "parts": [
+        {
+          "role": "待我审批",
+          "id": "3330:42971",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "2",
+          "id": "3330:42972",
+          "type": "TEXT",
+          "size": [
+            9,
+            20
+          ]
+        },
+        {
+          "role": "紧急标签",
+          "id": "3330:42973",
+          "type": "FRAME",
+          "size": [
+            78,
+            22
+          ]
+        },
+        {
+          "role": "审批 1 · 加急排产特批",
+          "id": "3330:42975",
+          "type": "FRAME",
+          "size": [
+            564,
+            112
+          ]
+        },
+        {
+          "role": "审批 2 · 底价授权",
+          "id": "3330:42990",
+          "type": "FRAME",
+          "size": [
+            564,
+            112
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/任务处理/审批决策",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43952",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/task-approval.png",
+      "layers": "assets/layers/task-approval.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 18,
+        "TEXT": 17
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43953",
+      "slug": "task-risk",
+      "section": 10,
+      "category": "任务处理",
+      "label": "风险处理",
+      "aliases": [
+        "风险处理",
+        "交付风险",
+        "高危卡点",
+        "异常处理",
+        "risk action"
+      ],
+      "intent": "聚焦单一高危阻塞项，呈现阻塞环节、根因说明、量化损失指标及立即处置动作。",
+      "fields": "标题、查看工单入口、高危卡点标识、阻塞标题+延误天数红标、根因描述、3 项量化影响指标、主次处置按钮",
+      "visual": "608 × 300 px，顶部浅橙警示区+中间 3 栏影响指标（发运推迟/回款延迟/加急成本）+底部黑/灰行动按钮。",
+      "check": "量化指标尽量给出具体天数和金额，行动按钮直指具体处置方案（如空运方案/风险预案）。",
+      "parts": [
+        {
+          "role": "交付风险",
+          "id": "3330:43006",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "查看工单",
+          "id": "3330:43007",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "清关延误",
+          "id": "3330:43008",
+          "type": "FRAME",
+          "size": [
+            564,
+            166
+          ]
+        },
+        {
+          "role": "btn_air",
+          "id": "3330:43021",
+          "type": "FRAME",
+          "size": [
+            130,
+            32
+          ]
+        },
+        {
+          "role": "btn_bom",
+          "id": "3330:43023",
+          "type": "FRAME",
+          "size": [
+            112,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/任务处理/风险处理",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43953",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/task-risk.png",
+      "layers": "assets/layers/task-risk.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 6,
+        "TEXT": 14
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43954",
+      "slug": "ai-followup",
+      "section": 11,
+      "category": "智能洞察",
+      "label": "跟进建议",
+      "aliases": [
+        "跟进建议",
+        "AI 推进建议",
+        "AI 洞察",
+        "智能建议",
+        "ai followup"
+      ],
+      "intent": "基于近期互动与报价，用 AI 一句话点破成交关键并给出可执行的下一步动作。",
+      "fields": "AI 标题与更新时间、加粗一句话判断、说明正文、依据来源标签、底部主次快捷动作按钮",
+      "visual": "608 × 162 px，浅蓝 AI 主题底色（#F4F6FF/#F0F2FF）配蓝边与品牌图标，层级极简紧凑。",
+      "check": "必须展示「依据」来源，不能无依据编造结论；AI 服务不可用时降级为 `state-ai-unavailable`。",
+      "parts": [
+        {
+          "role": "智能提醒 · 曲面",
+          "id": "3330:43026",
+          "type": "FRAME",
+          "size": [
+            258,
+            104
+          ]
+        },
+        {
+          "role": "推进建议与更新时间",
+          "id": "3330:43028",
+          "type": "FRAME",
+          "size": [
+            488,
+            28
+          ]
+        },
+        {
+          "role": "图标 / ArrowUpRight",
+          "id": "3330:43038",
+          "type": "FRAME",
+          "size": [
+            18,
+            18
+          ]
+        },
+        {
+          "role": "客户进入最终比价，加急排产是成交关键",
+          "id": "3330:43041",
+          "type": "TEXT",
+          "size": [
+            360,
+            28
+          ]
+        },
+        {
+          "role": "查看报价草稿 · 报价对照表",
+          "id": "3330:43042",
+          "type": "FRAME",
+          "size": [
+            142,
+            32
+          ]
+        },
+        {
+          "role": "客户要求 2 月中旬前验收。请在今天 17:00 前跟进排产特批，备好两版报价。",
+          "id": "3330:43061",
+          "type": "TEXT",
+          "size": [
+            481,
+            20
+          ]
+        },
+        {
+          "role": "依据 · 查看互动记录",
+          "id": "3330:43062",
+          "type": "FRAME",
+          "size": [
+            310,
+            32
+          ]
+        },
+        {
+          "role": "跟进审批",
+          "id": "3330:43068",
+          "type": "TEXT",
+          "size": [
+            56,
+            20
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/智能洞察/跟进建议",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43954",
+      "size": [
+        608,
+        162
+      ],
+      "radius": 18,
+      "preview": "assets/previews/ai-followup.png",
+      "layers": "assets/layers/ai-followup.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 12,
+        "VECTOR": 23,
+        "GROUP": 1,
+        "TEXT": 8
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43955",
+      "slug": "ai-judgment",
+      "section": 11,
+      "category": "智能洞察",
+      "label": "经营判断",
+      "aliases": [
+        "经营判断",
+        "经营简报",
+        "AI 风险研判",
+        "策略建议",
+        "ai judgment"
+      ],
+      "intent": "面向销售/经营负责人输出报价、排期、让价等经营权衡结论与核查入口。",
+      "fields": "标题、AI 研判副标与更新时间、核心策略结论、量化说明、依据来源与核查按钮",
+      "visual": "608 × 162 px，与 AI 推进建议同系浅蓝智慧卡片风格，强调结论先行与数据依据。",
+      "check": "区分静态设计示意与真实 AI 推演，前端落地需绑定真实数据源与更新时间。",
+      "parts": [
+        {
+          "role": "智能提醒 · 曲面",
+          "id": "3330:43070",
+          "type": "FRAME",
+          "size": [
+            258,
+            104
+          ]
+        },
+        {
+          "role": "当前重点与 AI 来源",
+          "id": "3330:43072",
+          "type": "FRAME",
+          "size": [
+            488,
+            28
+          ]
+        },
+        {
+          "role": "图标 / ArrowUpRight",
+          "id": "3330:43082",
+          "type": "FRAME",
+          "size": [
+            18,
+            18
+          ]
+        },
+        {
+          "role": "先确认加急排期，再决定是否让价",
+          "id": "3330:43085",
+          "type": "TEXT",
+          "size": [
+            300,
+            28
+          ]
+        },
+        {
+          "role": "查看排产表",
+          "id": "3330:43086",
+          "type": "FRAME",
+          "size": [
+            142,
+            32
+          ]
+        },
+        {
+          "role": "加急版比预算低 3 万元。先核实 2 月 15 日能否验收，标准版最多让价 4% 的申请待批。",
+          "id": "3330:43105",
+          "type": "TEXT",
+          "size": [
+            553,
+            20
+          ]
+        },
+        {
+          "role": "依据 · 报价、排产与沟通",
+          "id": "3330:43106",
+          "type": "FRAME",
+          "size": [
+            310,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/智能洞察/经营判断",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43955",
+      "size": [
+        608,
+        162
+      ],
+      "radius": 18,
+      "preview": "assets/previews/ai-judgment.png",
+      "layers": "assets/layers/ai-judgment.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 12,
+        "VECTOR": 23,
+        "GROUP": 1,
+        "TEXT": 7
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43956",
+      "slug": "ai-alert",
+      "section": 11,
+      "category": "智能洞察",
+      "label": "风险预警",
+      "aliases": [
+        "风险预警",
+        "AI 履约简报",
+        "产线预警",
+        "履约预警",
+        "ai alert"
+      ],
+      "intent": "结合产线工段或供应链数据，实时预警延误风险并测算补救方案成本与收益。",
+      "fields": "标题、实时研判标、风险结论、成本/挽回天数测算、依据来源与发起协调会按钮",
+      "visual": "608 × 162 px，浅蓝/浅紫 AI 简报容器配警示语义强调，底部按钮直接触发协作处置。",
+      "check": "成本与挽回周期需标注「预计」，不可作为已发生的实绩。",
+      "parts": [
+        {
+          "role": "智能提醒 · 曲面",
+          "id": "3330:43113",
+          "type": "FRAME",
+          "size": [
+            258,
+            104
+          ]
+        },
+        {
+          "role": "当前重点与 AI 来源",
+          "id": "3330:43115",
+          "type": "FRAME",
+          "size": [
+            488,
+            28
+          ]
+        },
+        {
+          "role": "图标 / ArrowUpRight",
+          "id": "3330:43125",
+          "type": "FRAME",
+          "size": [
+            18,
+            18
+          ]
+        },
+        {
+          "role": "查看报价草稿 · 报价对照表",
+          "id": "3330:43128",
+          "type": "FRAME",
+          "size": [
+            142,
+            32
+          ]
+        },
+        {
+          "role": "依据 · 查看互动记录",
+          "id": "3330:43147",
+          "type": "FRAME",
+          "size": [
+            310,
+            32
+          ]
+        },
+        {
+          "role": "主轴清关延误 4 天，建议评估空运方案",
+          "id": "3330:43153",
+          "type": "TEXT",
+          "size": [
+            346,
+            28
+          ]
+        },
+        {
+          "role": "空运将增加 4.2 万元成本，预计可追回 4 天，降低发运延期风险。",
+          "id": "3330:43154",
+          "type": "TEXT",
+          "size": [
+            412,
+            20
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/智能洞察/风险预警",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43956",
+      "size": [
+        608,
+        162
+      ],
+      "radius": 18,
+      "preview": "assets/previews/ai-alert.png",
+      "layers": "assets/layers/ai-alert.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 12,
+        "VECTOR": 23,
+        "GROUP": 1,
+        "TEXT": 7
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43957",
+      "slug": "biz-sandbox",
+      "section": 12,
+      "category": "专业业务组件",
+      "label": "交付沙盘",
+      "aliases": [
+        "交付沙盘",
+        "3D 交付沙盘",
+        "工段沙盘",
+        "生产交付",
+        "delivery sandbox"
+      ],
+      "intent": "以 2.5D 等轴测工段沙盘呈现当前主工段与下一工段的履约进度和阻塞位置。",
+      "fields": "标题、查看全部工段入口、双工段 2.5D 沙盘视图（当前进度蓝标/下工段延误橙标）、底栏 3 项指标（履约进度/距交期/偏差）",
+      "visual": "608 × 386 px，中间 564×260 浅灰舞台内嵌矢量 2.5D 产线沙盘，底部三栏 KPI 清晰收口。",
+      "check": "2.5D 矢量缩放必须保持等比；偏差为负值时用珊瑚橙 #DC5D38 强调。",
+      "parts": [
+        {
+          "role": "3D 交付沙盘",
+          "id": "3330:43156",
+          "type": "TEXT",
+          "size": [
+            102,
+            24
+          ]
+        },
+        {
+          "role": "查看全部工段",
+          "id": "3330:43157",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "当前工段与下一工段",
+          "id": "3330:43158",
+          "type": "FRAME",
+          "size": [
+            564,
+            260
+          ]
+        },
+        {
+          "role": "履约进度",
+          "id": "3330:43277",
+          "type": "TEXT",
+          "size": [
+            52,
+            18
+          ]
+        },
+        {
+          "role": "68%",
+          "id": "3330:43278",
+          "type": "TEXT",
+          "size": [
+            40,
+            24
+          ]
+        },
+        {
+          "role": "距合同交期",
+          "id": "3330:43279",
+          "type": "TEXT",
+          "size": [
+            65,
+            18
+          ]
+        },
+        {
+          "role": "24 天",
+          "id": "3330:43280",
+          "type": "TEXT",
+          "size": [
+            46,
+            24
+          ]
+        },
+        {
+          "role": "关键路径偏差",
+          "id": "3330:43281",
+          "type": "TEXT",
+          "size": [
+            78,
+            18
+          ]
+        },
+        {
+          "role": "−4 天",
+          "id": "3330:43282",
+          "type": "TEXT",
+          "size": [
+            50,
+            24
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/专业业务组件/交付沙盘",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43957",
+      "size": [
+        608,
+        386
+      ],
+      "radius": 18,
+      "preview": "assets/previews/biz-sandbox.png",
+      "layers": "assets/layers/biz-sandbox.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 9,
+        "TEXT": 14,
+        "VECTOR": 103,
+        "GROUP": 2
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43958",
+      "slug": "biz-station",
+      "section": 12,
+      "category": "专业业务组件",
+      "label": "工段详情",
+      "aliases": [
+        "工段详情",
+        "厂内智能装配",
+        "工单进度",
+        "工序详情",
+        "station detail"
+      ],
+      "intent": "展示单个生产/交付工段的工单编号、负责人、总完成率及各子工序质检进度。",
+      "fields": "标题、查看工单入口、状态标、工单号与负责人、大号完成率、4 条子工序进度条、计划工期/主操与底栏按钮",
+      "visual": "608 × 386 px，头部蓝色大百分比，中间 2×2 子工序进度面板，底部蓝主按钮查看完整工单。",
+      "check": "已完成 100% 工序用绿色标记「质检通过」，进行中用聚焦蓝，阻塞用警示橙。",
+      "parts": [
+        {
+          "role": "厂内智能装配",
+          "id": "3330:43284",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "查看工单",
+          "id": "3330:43285",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "n_badge",
+          "id": "3330:43286",
+          "type": "FRAME",
+          "size": [
+            62,
+            20
+          ]
+        },
+        {
+          "role": "工单 WO-2026-0842-02 · 负责 陆明远",
+          "id": "3330:43288",
+          "type": "TEXT",
+          "size": [
+            221,
+            16
+          ]
+        },
+        {
+          "role": "78%",
+          "id": "3330:43289",
+          "type": "TEXT",
+          "size": [
+            136,
+            30
+          ]
+        },
+        {
+          "role": "进度",
+          "id": "3330:43290",
+          "type": "FRAME",
+          "size": [
+            564,
+            8
+          ]
+        },
+        {
+          "role": "sub1_机架导轨",
+          "id": "3330:43292",
+          "type": "FRAME",
+          "size": [
+            284,
+            48
+          ]
+        },
+        {
+          "role": "sub2_机械臂标定",
+          "id": "3330:43297",
+          "type": "FRAME",
+          "size": [
+            284,
+            48
+          ]
+        },
+        {
+          "role": "sub3_定子合装",
+          "id": "3330:43302",
+          "type": "FRAME",
+          "size": [
+            284,
+            48
+          ]
+        },
+        {
+          "role": "sub4_微公差复检",
+          "id": "3330:43307",
+          "type": "FRAME",
+          "size": [
+            284,
+            48
+          ]
+        },
+        {
+          "role": "计划完工 12-28 · 提前 1 天",
+          "id": "3330:43312",
+          "type": "TEXT",
+          "size": [
+            149,
+            16
+          ]
+        },
+        {
+          "role": "在岗 6 人 · FPY 98.2%",
+          "id": "3330:43313",
+          "type": "TEXT",
+          "size": [
+            129,
+            16
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/专业业务组件/工段详情",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43958",
+      "size": [
+        608,
+        386
+      ],
+      "radius": 18,
+      "preview": "assets/previews/biz-station.png",
+      "layers": "assets/layers/biz-station.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 19,
+        "TEXT": 17
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43959",
+      "slug": "biz-map",
+      "section": 12,
+      "category": "专业业务组件",
+      "label": "客户地图",
+      "aliases": [
+        "客户地图",
+        "客户位置",
+        "地理位置",
+        "地址导航",
+        "customer map"
+      ],
+      "intent": "展示客户工厂/办公地理位置，方便销售安排拜访与一键导航。",
+      "fields": "标题、安排拜访按钮、地图视口与中心定位点+名称浮标、底栏详细地址与导航链接",
+      "visual": "608 × 386 px，圆角地图容器居中突出定位脉冲点，底栏左侧定位图标+完整地址、右侧蓝字导航。",
+      "check": "前端实现应接入真实地图组件（高德/腾讯/Mapbox 等），设计稿地图仅作视觉占位。",
+      "parts": [
+        {
+          "role": "客户位置",
+          "id": "3330:43320",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "安排拜访",
+          "id": "3330:43321",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "宁波市鄞州区",
+          "id": "3330:43322",
+          "type": "FRAME",
+          "size": [
+            564,
+            258
+          ]
+        },
+        {
+          "role": "客户地址",
+          "id": "3330:43333",
+          "type": "FRAME",
+          "size": [
+            365,
+            28
+          ]
+        },
+        {
+          "role": "查看路线",
+          "id": "3330:43338",
+          "type": "FRAME",
+          "size": [
+            66,
+            24
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/专业业务组件/客户地图",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43959",
+      "size": [
+        608,
+        386
+      ],
+      "radius": 18,
+      "preview": "assets/previews/biz-map.png",
+      "layers": "assets/layers/biz-map.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 10,
+        "TEXT": 6,
+        "RECTANGLE": 1,
+        "ELLIPSE": 1,
+        "VECTOR": 5
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43960",
+      "slug": "biz-preview",
+      "section": 12,
+      "category": "专业业务组件",
+      "label": "附件预览",
+      "aliases": [
+        "附件预览",
+        "方案附件",
+        "文档预览",
+        "PDF 预览",
+        "file preview"
+      ],
+      "intent": "在详情页中直接预览核心 PDF/方案首页与关键参数摘要，减少频繁下载跳转。",
+      "fields": "标题、查看原件入口、内置文档缩略页（标题/版本/核心章节参数）、页码指示（1/6）、底栏文件信息与下载图标",
+      "visual": "608 × 300 px，浅灰舞台内居中悬浮白纸文档预览卡，底栏展示文件图标、文件名、页数与大小。",
+      "check": "适合单份主方案重点展示；多份资料并列请改用 `list-files`。",
+      "parts": [
+        {
+          "role": "方案附件",
+          "id": "3330:43827",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "查看原件",
+          "id": "3330:43828",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "文档预览",
+          "id": "3330:43829",
+          "type": "FRAME",
+          "size": [
+            564,
+            165
+          ]
+        },
+        {
+          "role": "文件类型",
+          "id": "3330:43842",
+          "type": "FRAME",
+          "size": [
+            38,
+            38
+          ]
+        },
+        {
+          "role": "电芯检测方案 V2.pdf",
+          "id": "3330:43851",
+          "type": "TEXT",
+          "size": [
+            133,
+            20
+          ]
+        },
+        {
+          "role": "周明轩 · 12 月 18 日 · 2.4 MB",
+          "id": "3330:43852",
+          "type": "TEXT",
+          "size": [
+            181,
+            16
+          ]
+        },
+        {
+          "role": "资料 / 预览与下载",
+          "id": "3330:43853",
+          "type": "INSTANCE",
+          "size": [
+            77,
+            34
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/专业业务组件/附件预览",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43960",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/biz-preview.png",
+      "layers": "assets/layers/biz-preview.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 10,
+        "TEXT": 15,
+        "VECTOR": 11,
+        "INSTANCE": 1
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43961",
+      "slug": "biz-diff",
+      "section": 12,
+      "category": "专业业务组件",
+      "label": "字段变更对比",
+      "aliases": [
+        "字段变更对比",
+        "报价版本对比",
+        "版本对比",
+        "diff",
+        "version diff"
+      ],
+      "intent": "逐行对比同一对象两个版本（如 V2 已发送 vs V3 草稿）的差异字段及变化幅度。",
+      "fields": "标题、版本记录入口、3 列表头（变更字段 / 旧版本 / 新版本）、差异行（旧值灰/新值蓝高亮）、底栏变化总结",
+      "visual": "608 × 300 px，对比表清晰区分旧版弱化态与新版蓝字加粗态，底部标明变更项总数。",
+      "check": "仅列出发生变化的字段以降低噪音；完整属性查看请用 `info-double` 或 `profile-archive`。",
+      "parts": [
+        {
+          "role": "报价版本对比",
+          "id": "3330:43864",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "版本记录",
+          "id": "3330:43865",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "版本",
+          "id": "3330:43866",
+          "type": "FRAME",
+          "size": [
+            564,
+            34
+          ]
+        },
+        {
+          "role": "排产方式",
+          "id": "3330:43870",
+          "type": "FRAME",
+          "size": [
+            564,
+            48
+          ]
+        },
+        {
+          "role": "报价金额",
+          "id": "3330:43877",
+          "type": "FRAME",
+          "size": [
+            564,
+            48
+          ]
+        },
+        {
+          "role": "交付周期",
+          "id": "3330:43884",
+          "type": "FRAME",
+          "size": [
+            564,
+            48
+          ]
+        },
+        {
+          "role": "沈嘉宁更新于今天 15:10",
+          "id": "3330:43891",
+          "type": "TEXT",
+          "size": [
+            138,
+            18
+          ]
+        },
+        {
+          "role": "3 项变更",
+          "id": "3330:43892",
+          "type": "TEXT",
+          "size": [
+            172,
+            20
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/专业业务组件/字段变更对比",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43961",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/biz-diff.png",
+      "layers": "assets/layers/biz-diff.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 11,
+        "TEXT": 16,
+        "VECTOR": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43962",
+      "slug": "biz-docs",
+      "section": 12,
+      "category": "专业业务组件",
+      "label": "关联单据",
+      "aliases": [
+        "关联单据",
+        "关联商机",
+        "关联报价单",
+        "关联审批单",
+        "related docs"
+      ],
+      "intent": "列表式挂接并快速跳转关联的商机、报价单、合同、审批单等跨模块业务单据。",
+      "fields": "标题、＋关联单据入口、3–4 条单据行（类型徽标、单据名称、单号、状态文案与右侧跳转箭头）",
+      "visual": "608 × 300 px，左侧按单据类型分列标签，中部名称+单号双行，右侧状态色+箭头。",
+      "check": "适合列表快速跳转；需要表达上下游流转关系用 `rel-upstream`，全量全景视图用 Section 15 关联图谱。",
+      "parts": [
+        {
+          "role": "关联单据",
+          "id": "3330:43894",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "＋ 关联单据",
+          "id": "3330:43895",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "商机 · OP-2026-0128",
+          "id": "3330:43896",
+          "type": "FRAME",
+          "size": [
+            564,
+            72
+          ]
+        },
+        {
+          "role": "报价单 · QT-2026-0216",
+          "id": "3330:43905",
+          "type": "FRAME",
+          "size": [
+            564,
+            72
+          ]
+        },
+        {
+          "role": "审批单 · AP-2026-0103",
+          "id": "3330:43914",
+          "type": "FRAME",
+          "size": [
+            564,
+            72
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/专业业务组件/关联单据",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43962",
+      "size": [
+        608,
+        300
+      ],
+      "radius": 18,
+      "preview": "assets/previews/biz-docs.png",
+      "layers": "assets/layers/biz-docs.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 12,
+        "TEXT": 14,
+        "VECTOR": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43963",
+      "slug": "state-normal",
+      "section": 13,
+      "category": "组件状态",
+      "label": "正常",
+      "aliases": [
+        "正常态",
+        "默认状态",
+        "组件状态正常",
+        "normal state"
+      ],
+      "intent": "作为 12 种组件状态的视觉基准对照，展示有完整业务数据时的标准卡片样式。",
+      "fields": "标题、次操作链接、正常业务内容（示例：客户交付对接人 3 位卡片）",
+      "visual": "608 × 148 px，统一状态卡尺寸，便于与其余 11 种状态横向/纵向切换对照。",
+      "check": "切换任意边界状态时，外框圆角、标题位置和整体高度保持稳定以防页面跳动。",
+      "parts": [
+        {
+          "role": "客户交付对接人",
+          "id": "3330:43343",
+          "type": "TEXT",
+          "size": [
+            126,
+            24
+          ]
+        },
+        {
+          "role": "关系地图",
+          "id": "3330:43344",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "ct1_顾明远",
+          "id": "3330:43345",
+          "type": "FRAME",
+          "size": [
+            182,
+            60
+          ]
+        },
+        {
+          "role": "ct2_孙倩",
+          "id": "3330:43351",
+          "type": "FRAME",
+          "size": [
+            184,
+            60
+          ]
+        },
+        {
+          "role": "ct3_周宏",
+          "id": "3330:43357",
+          "type": "FRAME",
+          "size": [
+            182,
+            60
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/正常",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43963",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-normal.png",
+      "layers": "assets/layers/state-normal.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 7,
+        "TEXT": 14
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43964",
+      "slug": "state-loading",
+      "section": 13,
+      "category": "组件状态",
+      "label": "加载中",
+      "aliases": [
+        "加载中",
+        "骨架屏",
+        "loading",
+        "skeleton"
+      ],
+      "intent": "数据请求尚未返回时以骨架屏占位，保留卡片标题避免界面闪烁。",
+      "fields": "卡片标题、内容区灰底圆角骨架条（模拟真实内容结构）",
+      "visual": "608 × 148 px，仅保留标题文字，主体以浅灰圆角块占位，不出现空白大洞。",
+      "check": "骨架布局应近似正常态结构；切勿在加载态展示过期的上一次缓存数字。",
+      "parts": [
+        {
+          "role": "客户交付对接人",
+          "id": "3330:43364",
+          "type": "TEXT",
+          "size": [
+            126,
+            24
+          ]
+        },
+        {
+          "role": "联系人骨架",
+          "id": "3330:43365",
+          "type": "FRAME",
+          "size": [
+            182,
+            60
+          ]
+        },
+        {
+          "role": "联系人骨架",
+          "id": "3330:43369",
+          "type": "FRAME",
+          "size": [
+            182,
+            60
+          ]
+        },
+        {
+          "role": "联系人骨架",
+          "id": "3330:43373",
+          "type": "FRAME",
+          "size": [
+            182,
+            60
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/加载中",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43964",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-loading.png",
+      "layers": "assets/layers/state-loading.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 13,
+        "TEXT": 1
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43965",
+      "slug": "state-empty",
+      "section": 13,
+      "category": "组件状态",
+      "label": "暂无数据",
+      "aliases": [
+        "暂无数据",
+        "空数据",
+        "空态",
+        "empty state"
+      ],
+      "intent": "用户有权查看且请求成功，但该模块尚未录入任何业务数据时使用。",
+      "fields": "卡片标题、柔和空态说明文案、主引导按钮（如「＋ 新增联系人」）",
+      "visual": "608 × 148 px，浅灰居中空态面板配次级引导按钮，明确告知可立即补充。",
+      "check": "严禁与 `state-no-match`（筛选无结果）和 `state-no-permission`（无权限）混用。",
+      "parts": [
+        {
+          "role": "客户交付对接人",
+          "id": "3330:43378",
+          "type": "TEXT",
+          "size": [
+            126,
+            24
+          ]
+        },
+        {
+          "role": "暂未添加交付对接人",
+          "id": "3330:43379",
+          "type": "TEXT",
+          "size": [
+            126,
+            20
+          ]
+        },
+        {
+          "role": "＋ 新增联系人",
+          "id": "3330:43380",
+          "type": "FRAME",
+          "size": [
+            122,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/暂无数据",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43965",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-empty.png",
+      "layers": "assets/layers/state-empty.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43966",
+      "slug": "state-no-match",
+      "section": 13,
+      "category": "组件状态",
+      "label": "筛选无结果",
+      "aliases": [
+        "筛选无结果",
+        "搜索无结果",
+        "筛选为空",
+        "no match",
+        "empty filter"
+      ],
+      "intent": "模块本身有数据，但在当前筛选/时间条件下匹配 0 条时使用。",
+      "fields": "卡片标题、当前生效筛选标签（如「近 7 天」）、提示文案、快捷「清除筛选」按钮",
+      "visual": "608 × 148 px，必须回显当前筛选条件并提供一键重置，而不是引导新建。",
+      "check": "重置按钮应直接清空筛选条件恢复正常数据。",
+      "parts": [
+        {
+          "role": "互动记录",
+          "id": "3330:43383",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "近 7 天",
+          "id": "3330:43384",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "当前筛选条件下没有互动记录",
+          "id": "3330:43385",
+          "type": "TEXT",
+          "size": [
+            182,
+            20
+          ]
+        },
+        {
+          "role": "清除筛选",
+          "id": "3330:43386",
+          "type": "FRAME",
+          "size": [
+            100,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/筛选无结果",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43966",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-no-match.png",
+      "layers": "assets/layers/state-no-match.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 4
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43967",
+      "slug": "state-error",
+      "section": 13,
+      "category": "组件状态",
+      "label": "加载失败",
+      "aliases": [
+        "加载失败",
+        "网络错误",
+        "请求失败",
+        "error state"
+      ],
+      "intent": "接口超时、网络断开或服务端报错导致内容加载失败时的容错状态。",
+      "fields": "卡片标题、失败原因简述、快捷「重新加载」重试按钮",
+      "visual": "608 × 148 px，克制柔和的提示容器，不暴露堆栈报错代码，突出重试入口。",
+      "check": "重试仅刷新当前卡片局部数据，避免整页刷新打断用户其他操作。",
+      "parts": [
+        {
+          "role": "相关资料",
+          "id": "3330:43389",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "资料加载失败，请检查网络后重试",
+          "id": "3330:43390",
+          "type": "TEXT",
+          "size": [
+            210,
+            20
+          ]
+        },
+        {
+          "role": "重新加载",
+          "id": "3330:43391",
+          "type": "FRAME",
+          "size": [
+            100,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/加载失败",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43967",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-error.png",
+      "layers": "assets/layers/state-error.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43968",
+      "slug": "state-no-permission",
+      "section": 13,
+      "category": "组件状态",
+      "label": "无查看权限",
+      "aliases": [
+        "无查看权限",
+        "无权限",
+        "权限受限",
+        "no permission",
+        "restricted"
+      ],
+      "intent": "当前用户无权查看报价成本、毛利等敏感模块时的安全降级状态。",
+      "fields": "卡片标题、锁形提示图标与权限说明、右侧「申请权限」按钮",
+      "visual": "608 × 148 px，浅灰锁定面板，彻底隐藏敏感数值与列表。",
+      "check": "绝对禁止在卡片、悬浮提示、源码或接口响应中泄露未获权的真实金额或字段。",
+      "parts": [
+        {
+          "role": "报价与毛利测算",
+          "id": "3330:43394",
+          "type": "TEXT",
+          "size": [
+            126,
+            24
+          ]
+        },
+        {
+          "role": "图标 / LockKeyhole",
+          "id": "3330:43395",
+          "type": "FRAME",
+          "size": [
+            14,
+            14
+          ]
+        },
+        {
+          "role": "暂无查看报价成本的权限",
+          "id": "3330:43399",
+          "type": "TEXT",
+          "size": [
+            154,
+            20
+          ]
+        },
+        {
+          "role": "申请权限",
+          "id": "3330:43400",
+          "type": "FRAME",
+          "size": [
+            100,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/无查看权限",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43968",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-no-permission.png",
+      "layers": "assets/layers/state-no-permission.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 3,
+        "TEXT": 3,
+        "VECTOR": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43969",
+      "slug": "state-first-use",
+      "section": 13,
+      "category": "组件状态",
+      "label": "首次使用",
+      "aliases": [
+        "首次使用",
+        "新手引导",
+        "空态引导",
+        "模板推荐",
+        "first use",
+        "onboarding"
+      ],
+      "intent": "首次进入尚无历史记录的核心工作模块时，提供具体操作建议与模板入口。",
+      "fields": "卡片标题、模板入口、推荐第一步加粗引导、补充说明、立即执行主按钮",
+      "visual": "608 × 148 px，浅蓝/浅灰引导区，比普通空态更具业务行动指导性。",
+      "check": "文案应结合当前业务对象给出具体首步建议，而非空泛的「点击开始」。",
+      "parts": [
+        {
+          "role": "首次沟通",
+          "id": "3330:43403",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "沟通模板",
+          "id": "3330:43404",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "先联系负责相机标定的测试工程师",
+          "id": "3330:43405",
+          "type": "TEXT",
+          "size": [
+            225,
+            22
+          ]
+        },
+        {
+          "role": "了解不同型号切换时，标定工装是否需要重新调整。",
+          "id": "3330:43406",
+          "type": "TEXT",
+          "size": [
+            299,
+            18
+          ]
+        },
+        {
+          "role": "记录沟通",
+          "id": "3330:43407",
+          "type": "FRAME",
+          "size": [
+            100,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/首次使用",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43969",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-first-use.png",
+      "layers": "assets/layers/state-first-use.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 5
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43970",
+      "slug": "state-anomaly",
+      "section": 13,
+      "category": "组件状态",
+      "label": "数据异常",
+      "aliases": [
+        "数据异常",
+        "逾期提醒",
+        "业务异常",
+        "anomaly state"
+      ],
+      "intent": "数据校验异常或出现逾期未到账等业务告警时的轻量内联警示卡。",
+      "fields": "卡片标题、关联单据入口、异常红/橙胶囊（如「逾期 12 天」）、异常详情、处置按钮（如「发起催收」）",
+      "visual": "608 × 148 px，浅橙警示背景条配醒目状态标和行动按钮，一眼识别异常。",
+      "check": "异常胶囊写明具体偏差幅度（天数/金额），动作按钮直达闭环处理。",
+      "parts": [
+        {
+          "role": "回款计划",
+          "id": "3330:43410",
+          "type": "TEXT",
+          "size": [
+            72,
+            24
+          ]
+        },
+        {
+          "role": "查看合同",
+          "id": "3330:43411",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "逾期 12 天",
+          "id": "3330:43412",
+          "type": "FRAME",
+          "size": [
+            94,
+            30
+          ]
+        },
+        {
+          "role": "质保尾款 ¥180,000 尚未到账",
+          "id": "3330:43414",
+          "type": "TEXT",
+          "size": [
+            182,
+            20
+          ]
+        },
+        {
+          "role": "发起催收",
+          "id": "3330:43415",
+          "type": "FRAME",
+          "size": [
+            100,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/数据异常",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43970",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-anomaly.png",
+      "layers": "assets/layers/state-anomaly.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 3,
+        "TEXT": 5
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43971",
+      "slug": "state-editing",
+      "section": 13,
+      "category": "组件状态",
+      "label": "编辑中",
+      "aliases": [
+        "编辑中",
+        "行内编辑",
+        "表单编辑态",
+        "editing state"
+      ],
+      "intent": "用户在详情页卡片内直接修改单个或少量字段，无需跳转独立表单页。",
+      "fields": "卡片标题、右上「取消」链接、激活态蓝色描边输入框、品牌蓝「保存」主按钮",
+      "visual": "608 × 148 px，聚焦输入框带品牌蓝描边，保存按钮聚焦蓝高亮，取消弱化。",
+      "check": "提供明确的取消与保存退出路径；点击保存后过渡到 `state-submitting`。",
+      "parts": [
+        {
+          "role": "关键联系人",
+          "id": "3330:43418",
+          "type": "TEXT",
+          "size": [
+            90,
+            24
+          ]
+        },
+        {
+          "role": "取消",
+          "id": "3330:43419",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "联系人姓名",
+          "id": "3330:43420",
+          "type": "FRAME",
+          "size": [
+            444,
+            40
+          ]
+        },
+        {
+          "role": "保存",
+          "id": "3330:43423",
+          "type": "FRAME",
+          "size": [
+            100,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/编辑中",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43971",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-editing.png",
+      "layers": "assets/layers/state-editing.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 4,
+        "TEXT": 4
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43972",
+      "slug": "state-submitting",
+      "section": 13,
+      "category": "组件状态",
+      "label": "提交中",
+      "aliases": [
+        "提交中",
+        "处理中",
+        "防重复提交",
+        "submitting state"
+      ],
+      "intent": "表单保存或审批发起后等待服务端确认的过程态，防止重复点击。",
+      "fields": "卡片标题、防重复操作提示文案、禁用态「提交中…」胶囊按钮",
+      "visual": "608 × 148 px，按钮置灰/弱化不可点击，文案明确正在处理中。",
+      "check": "提交结束后必须明确流转至 `state-success` 或 `state-error`。",
+      "parts": [
+        {
+          "role": "加急排产申请",
+          "id": "3330:43426",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "优先排产申请正在提交，请勿重复操作",
+          "id": "3330:43427",
+          "type": "TEXT",
+          "size": [
+            238,
+            20
+          ]
+        },
+        {
+          "role": "提交中…",
+          "id": "3330:43428",
+          "type": "FRAME",
+          "size": [
+            100,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/提交中",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43972",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-submitting.png",
+      "layers": "assets/layers/state-submitting.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 3
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43973",
+      "slug": "state-success",
+      "section": 13,
+      "category": "组件状态",
+      "label": "操作成功",
+      "aliases": [
+        "操作成功",
+        "提交成功",
+        "已提交",
+        "success state"
+      ],
+      "intent": "审批发起或关键配置提交完成后的正向结果反馈卡片。",
+      "fields": "卡片标题、查看结果入口（如「查看审批」）、绿色「已提交」成功胶囊与下一步状态说明",
+      "visual": "608 × 148 px，柔和绿底成功条配绿色徽标，告知后续流转对象（如「已提交给总经理」）。",
+      "check": "给出结果查询入口，避免成功提示后用户找不到审批进度。",
+      "parts": [
+        {
+          "role": "加急排产申请",
+          "id": "3330:43431",
+          "type": "TEXT",
+          "size": [
+            108,
+            24
+          ]
+        },
+        {
+          "role": "查看审批",
+          "id": "3330:43432",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "已提交",
+          "id": "3330:43433",
+          "type": "FRAME",
+          "size": [
+            80,
+            30
+          ]
+        },
+        {
+          "role": "申请已提交给总经理，等待审批",
+          "id": "3330:43435",
+          "type": "TEXT",
+          "size": [
+            196,
+            20
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/操作成功",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43973",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-success.png",
+      "layers": "assets/layers/state-success.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 4
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43974",
+      "slug": "state-ai-unavailable",
+      "section": 13,
+      "category": "组件状态",
+      "label": "AI 暂不可用",
+      "aliases": [
+        "AI 暂不可用",
+        "AI 降级",
+        "AI 错误",
+        "ai unavailable",
+        "ai fallback"
+      ],
+      "intent": "AI 生成摘要或预测失败/超时时的优雅降级态，强调原始业务数据完整保留。",
+      "fields": "卡片标题、「重新生成」入口、降级安抚说明（保留全部原始记录）、查看原始记录按钮",
+      "visual": "608 × 148 px，明确区分 AI 服务故障与业务数据丢失，提供「重新生成」和「查看记录」双出路。",
+      "check": "不要因 AI 失败阻断用户查看底层原始互动记录或业务单据。",
+      "parts": [
+        {
+          "role": "AI 互动分析",
+          "id": "3330:43437",
+          "type": "TEXT",
+          "size": [
+            95,
+            24
+          ]
+        },
+        {
+          "role": "重新生成",
+          "id": "3330:43438",
+          "type": "TEXT",
+          "size": [
+            300,
+            20
+          ]
+        },
+        {
+          "role": "暂时无法生成分析，已保留全部 9 条互动记录。",
+          "id": "3330:43439",
+          "type": "TEXT",
+          "size": [
+            298,
+            20
+          ]
+        },
+        {
+          "role": "查看记录",
+          "id": "3330:43440",
+          "type": "FRAME",
+          "size": [
+            100,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/组件状态/AI 暂不可用",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43974",
+      "size": [
+        608,
+        148
+      ],
+      "radius": 18,
+      "preview": "assets/previews/state-ai-unavailable.png",
+      "layers": "assets/layers/state-ai-unavailable.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 2,
+        "TEXT": 4
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43975",
+      "slug": "composite-activity",
+      "section": 14,
+      "category": "复合业务卡片",
+      "label": "快捷录入与互动记录",
+      "aliases": [
+        "复合卡片",
+        "快捷录入与互动",
+        "互动工作卡",
+        "composite activity"
+      ],
+      "intent": "将「快捷互动录入 + 近期互动时间轴」合二为一的高频销售跟进主卡。",
+      "fields": "标题与计数、新增/智能录入入口、内嵌录入表单与工具栏、下方 2–3 条最新沟通时间轴",
+      "visual": "608 × 368 px，上下两段组合：上半部分复用带操作栏录入区，下半部分承接沟通时间轴。",
+      "check": "适合客户/商机主视角的日常高频跟进区，录入后即时插入下方时间轴顶部。",
+      "parts": [
+        {
+          "role": "互动记录 / 标题与操作",
+          "id": "3330:43443",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        },
+        {
+          "role": "时间线",
+          "id": "3330:43466",
+          "type": "RECTANGLE",
+          "size": [
+            1,
+            74
+          ]
+        },
+        {
+          "role": "电话沟通 · 唐文博",
+          "id": "3330:43467",
+          "type": "FRAME",
+          "size": [
+            564,
+            64
+          ]
+        },
+        {
+          "role": "现场拜访 · 韩宁",
+          "id": "3330:43490",
+          "type": "FRAME",
+          "size": [
+            564,
+            64
+          ]
+        },
+        {
+          "role": "新增互动 · 直接记录",
+          "id": "3330:43508",
+          "type": "FRAME",
+          "size": [
+            564,
+            100
+          ]
+        },
+        {
+          "role": "分隔",
+          "id": "3330:43547",
+          "type": "FRAME",
+          "size": [
+            514,
+            1
+          ]
+        },
+        {
+          "role": "近 30 天互动频率",
+          "id": "3330:43548",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/复合业务卡片/快捷录入与互动记录",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43975",
+      "size": [
+        608,
+        368
+      ],
+      "radius": 18,
+      "preview": "assets/previews/composite-activity.png",
+      "layers": "assets/layers/composite-activity.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 41,
+        "TEXT": 24,
+        "VECTOR": 40,
+        "RECTANGLE": 35,
+        "GROUP": 1,
+        "ELLIPSE": 1
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43976",
+      "slug": "composite-finance",
+      "section": 14,
+      "category": "复合业务卡片",
+      "label": "经营指标与分期回款",
+      "aliases": [
+        "复合卡片",
+        "订单经营",
+        "回款健康度",
+        "成本构成",
+        "composite finance"
+      ],
+      "intent": "在一张复合卡中联动呈现「回款/毛利/待回款指标 + 成本构成条 + 4 期回款计划」。",
+      "fields": "标题与健康态标、3 栏核心 KPI（已回款/预估毛利率/待回款）、成本构成横向堆叠条、4 期回款明细",
+      "visual": "608 × 368 px，三段式垂直排布：指标层 → 构成层 → 分期计划层，全局统一蓝/黑/橙语义。",
+      "check": "已回款金额、待回款金额与下方分期计划总额必须账实一致。",
+      "parts": [
+        {
+          "role": "订单经营与回款健康度",
+          "id": "3330:43585",
+          "type": "TEXT",
+          "size": [
+            180,
+            24
+          ]
+        },
+        {
+          "role": "毛利健康",
+          "id": "3330:43586",
+          "type": "FRAME",
+          "size": [
+            146,
+            22
+          ]
+        },
+        {
+          "role": "核心财务指标",
+          "id": "3330:43588",
+          "type": "FRAME",
+          "size": [
+            564,
+            78
+          ]
+        },
+        {
+          "role": "实际成本与毛利构成",
+          "id": "3330:43601",
+          "type": "TEXT",
+          "size": [
+            117,
+            18
+          ]
+        },
+        {
+          "role": "外协与空运超支 +¥6.8万",
+          "id": "3330:43602",
+          "type": "TEXT",
+          "size": [
+            133,
+            16
+          ]
+        },
+        {
+          "role": "成本构成条",
+          "id": "3330:43603",
+          "type": "FRAME",
+          "size": [
+            564,
+            10
+          ]
+        },
+        {
+          "role": "成本图例",
+          "id": "3330:43609",
+          "type": "FRAME",
+          "size": [
+            449,
+            16
+          ]
+        },
+        {
+          "role": "div_fin",
+          "id": "3330:43619",
+          "type": "FRAME",
+          "size": [
+            564,
+            1
+          ]
+        },
+        {
+          "role": "回款节点与履约挂钩",
+          "id": "3330:43620",
+          "type": "TEXT",
+          "size": [
+            117,
+            18
+          ]
+        },
+        {
+          "role": "关联 3D 工段自动触发开票",
+          "id": "3330:43621",
+          "type": "TEXT",
+          "size": [
+            144,
+            16
+          ]
+        },
+        {
+          "role": "回款节奏四期",
+          "id": "3330:43622",
+          "type": "FRAME",
+          "size": [
+            564,
+            70
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/复合业务卡片/经营指标与分期回款",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43976",
+      "size": [
+        608,
+        368
+      ],
+      "radius": 18,
+      "preview": "assets/previews/composite-finance.png",
+      "layers": "assets/layers/composite-finance.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 24,
+        "TEXT": 30,
+        "VECTOR": 1
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3330:43977",
+      "slug": "composite-collection",
+      "section": 14,
+      "category": "复合业务卡片",
+      "label": "回款进度与增购清单",
+      "aliases": [
+        "复合卡片",
+        "回款催收",
+        "增购机会",
+        "回款与增购",
+        "composite collection"
+      ],
+      "intent": "把「回款进度条 + 分期明细」与「订单内增购与维保机会」组合，打通履约与二次变现。",
+      "fields": "标题与进度标、总回款进度与下笔催收高亮、4 期明细条、下方增购/维保机会列表及预计增收金额",
+      "visual": "608 × 368 px，上半区回款催收高亮聚焦橙/蓝，下半区以卡片列表突出增购金额（蓝字右对齐）。",
+      "check": "逾期或近期应催收节点用橙色突出，增购项标明预计增量金额与来源。",
+      "parts": [
+        {
+          "role": "回款催收与增购机会",
+          "id": "3330:43640",
+          "type": "TEXT",
+          "size": [
+            162,
+            24
+          ]
+        },
+        {
+          "role": "回款健康标签",
+          "id": "3330:43641",
+          "type": "FRAME",
+          "size": [
+            147,
+            22
+          ]
+        },
+        {
+          "role": "已回款金额 / 合同总额",
+          "id": "3330:43643",
+          "type": "TEXT",
+          "size": [
+            122,
+            16
+          ]
+        },
+        {
+          "role": "¥1,872,000",
+          "id": "3330:43644",
+          "type": "TEXT",
+          "size": [
+            144,
+            32
+          ]
+        },
+        {
+          "role": "/ ¥468 万",
+          "id": "3330:43645",
+          "type": "TEXT",
+          "size": [
+            62,
+            20
+          ]
+        },
+        {
+          "role": "pct_pill",
+          "id": "3330:43646",
+          "type": "FRAME",
+          "size": [
+            44,
+            20
+          ]
+        },
+        {
+          "role": "下笔催收高亮框",
+          "id": "3330:43648",
+          "type": "FRAME",
+          "size": [
+            222,
+            50
+          ]
+        },
+        {
+          "role": "回款进度分段条",
+          "id": "3330:43652",
+          "type": "FRAME",
+          "size": [
+            564,
+            10
+          ]
+        },
+        {
+          "role": "四期里程碑明细条",
+          "id": "3330:43657",
+          "type": "FRAME",
+          "size": [
+            564,
+            62
+          ]
+        },
+        {
+          "role": "div_up",
+          "id": "3330:43678",
+          "type": "FRAME",
+          "size": [
+            564,
+            1
+          ]
+        },
+        {
+          "role": "订单内增购与续签机会",
+          "id": "3330:43679",
+          "type": "TEXT",
+          "size": [
+            150,
+            20
+          ]
+        },
+        {
+          "role": "潜在增收 +¥44 万",
+          "id": "3330:43680",
+          "type": "TEXT",
+          "size": [
+            97,
+            16
+          ]
+        }
+      ],
+      "figmaName": "EVO 详情/复合业务卡片/回款进度与增购清单",
+      "type": "COMPONENT",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3330-43977",
+      "size": [
+        608,
+        368
+      ],
+      "radius": 16,
+      "preview": "assets/previews/composite-collection.png",
+      "layers": "assets/layers/composite-collection.json",
+      "counts": {
+        "COMPONENT": 1,
+        "FRAME": 23,
+        "TEXT": 29
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3751:15604",
+      "slug": "profile-archive",
+      "section": 15,
+      "category": "基础档案与关联图谱",
+      "label": "基础档案（三列 24 项）",
+      "aliases": [
+        "基础档案",
+        "客户档案",
+        "三列字段",
+        "完整档案",
+        "工商资料",
+        "customer profile",
+        "archive"
+      ],
+      "intent": "在客户详情页完整呈现 24 项高密度基础档案（身份、分类、工商、银行、地址、规模、结算、归属）。",
+      "fields": "标题、「24 项已填」灰标、蓝底「编辑档案」按钮与展开箭头、8 行 × 3 列（232/160/140px）结构化字段",
+      "visual": "608 × 480 px 完整纵向 Auto Layout 卡片，内宽 564px，每行 35px + 1px 浅灰分割线 + 8px 节奏间距，含等级/状态胶囊。",
+      "check": "此卡为可编辑 FRAME（非 COMPONENT），支持直接增减字段行并同步更新顶部「N 项已填」胶囊。",
+      "parts": [
+        {
+          "role": "基础档案 / 标题与操作",
+          "id": "3751:15605",
+          "type": "FRAME",
+          "size": [
+            564,
+            32
+          ]
+        },
+        {
+          "role": "基础字段网格",
+          "id": "3751:15620",
+          "type": "FRAME",
+          "size": [
+            564,
+            399
+          ]
+        }
+      ],
+      "figmaName": "模块 · 基础档案",
+      "type": "FRAME",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3751-15604",
+      "size": [
+        608,
+        480
+      ],
+      "radius": 18,
+      "preview": "assets/previews/profile-archive.png",
+      "layers": "assets/layers/profile-archive.json",
+      "counts": {
+        "FRAME": 53,
+        "TEXT": 53,
+        "VECTOR": 4
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 15,
+        "paddingRight": 21,
+        "paddingBottom": 18,
+        "paddingLeft": 21,
+        "itemSpacing": 14,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      }
+    },
+    {
+      "id": "3751:15681",
+      "slug": "graph-flat",
+      "section": 15,
+      "category": "基础档案与关联图谱",
+      "label": "关联图谱 · 极简扁平知识图谱",
+      "aliases": [
+        "关联图谱",
+        "知识图谱",
+        "极简扁平",
+        "放射图谱",
+        "方案02",
+        "flat graph",
+        "knowledge graph"
+      ],
+      "intent": "以最清晰、易读的两层放射胶囊网络展示客户全量关联实体（6 个一级核心单据 + 16 个二级衍生单据）。",
+      "fields": "标题栏与展开图标、中心客户蓝胶囊、6 个一级带计数胶囊（商机/合同/订单/收款单/联系人/报价单）、16 个二级扩展实体标签",
+      "visual": "608 × 480 px，舞台 576 × 408（圆角 14px），淡蓝光场+微点阵+星轨圆环+四角微角标，纯矢量与可编辑胶囊。",
+      "check": "信息覆盖最全且可读性最高，适合日常业务详情页默认落地；缩放舞台时胶囊保持原字号只重算中心坐标。",
+      "parts": [
+        {
+          "role": "舞台 02 · 极简扁平",
+          "id": "3751:15682",
+          "type": "FRAME",
+          "size": [
+            576,
+            408
+          ]
+        },
+        {
+          "role": "标题栏 02",
+          "id": "3751:15786",
+          "type": "FRAME",
+          "size": [
+            568,
+            28
+          ]
+        }
+      ],
+      "figmaName": "方案 02 · 极简扁平知识图谱",
+      "type": "FRAME",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3751-15681",
+      "size": [
+        608,
+        480
+      ],
+      "radius": 18,
+      "preview": "assets/previews/graph-flat.png",
+      "layers": "assets/layers/graph-flat.json",
+      "counts": {
+        "FRAME": 53,
+        "ELLIPSE": 5,
+        "VECTOR": 29,
+        "TEXT": 24
+      }
+    },
+    {
+      "id": "3751:15792",
+      "slug": "graph-hex-iso",
+      "section": 15,
+      "category": "基础档案与关联图谱",
+      "label": "关联图谱 · 2.5D 等轴测六边形拓扑",
+      "aliases": [
+        "关联图谱",
+        "等轴测",
+        "六边形拓扑",
+        "2.5D 拓扑",
+        "方案03",
+        "hex graph",
+        "isometric"
+      ],
+      "intent": "按四大业务域（商机售前/订单履约/财务回款/客户协同）分区聚合并用 3D 堆叠柱体现各域体量与主链路聚焦。",
+      "fields": "标题栏、顶部核心客户菱形枢纽、4 块等轴测六边形域台+3D 计数柱、主链路蓝色高亮弧线与各域汇总标牌",
+      "visual": "608 × 480 px，舞台 576 × 408，全矢量 2.5D 等轴测构图，聚焦域用珊瑚橙描边+蓝光环突出。",
+      "check": "适合需要对比四大业务域体量与当前核心推进链路的场景；修改尺寸时必须严格等比缩放以保持 30° 等轴测角。",
+      "parts": [
+        {
+          "role": "舞台 03 · 等轴测六边形",
+          "id": "3751:15793",
+          "type": "FRAME",
+          "size": [
+            576,
+            408
+          ]
+        },
+        {
+          "role": "标题栏 03",
+          "id": "3751:15950",
+          "type": "FRAME",
+          "size": [
+            568,
+            28
+          ]
+        }
+      ],
+      "figmaName": "方案 03 · 2.5D 等轴测六边形拓扑",
+      "type": "FRAME",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3751-15792",
+      "size": [
+        608,
+        480
+      ],
+      "radius": 18,
+      "preview": "assets/previews/graph-hex-iso.png",
+      "layers": "assets/layers/graph-hex-iso.json",
+      "counts": {
+        "FRAME": 11,
+        "VECTOR": 130,
+        "ELLIPSE": 13,
+        "TEXT": 10
+      }
+    },
+    {
+      "id": "3751:15956",
+      "slug": "graph-porcelain",
+      "section": 15,
+      "category": "基础档案与关联图谱",
+      "label": "关联图谱 · 白瓷蓝釉 2.5D 立体沙盘",
+      "aliases": [
+        "关联图谱",
+        "白瓷蓝釉",
+        "立体沙盘",
+        "2.5D 沙盘",
+        "方案04",
+        "porcelain sandbox"
+      ],
+      "intent": "以高质感白瓷阶梯底座 + 蓝釉发光管线串联核心客户与商机、报价、订单、收款、联系人等主干链路。",
+      "fields": "标题栏、中心黑底客户铭牌与蓝色主塔、6 处核心实体立体模块与浮标、次级灰白实体底座、蓝釉发光管线",
+      "visual": "608 × 480 px，舞台 576 × 408，全矢量白瓷阶梯建筑风 2.5D 立体沙盘，留白克制高级。",
+      "check": "视觉品质感极强，适合大客户总览/演示型详情页；等比缩放矢量图形，保持标签原字号不挤压。",
+      "parts": [
+        {
+          "role": "舞台 04 · 白瓷蓝釉沙盘",
+          "id": "3751:15957",
+          "type": "FRAME",
+          "size": [
+            576,
+            408
+          ]
+        },
+        {
+          "role": "标题栏 04",
+          "id": "3751:16074",
+          "type": "FRAME",
+          "size": [
+            568,
+            28
+          ]
+        }
+      ],
+      "figmaName": "方案 04 · 白瓷蓝釉 2.5D 立体沙盘",
+      "type": "FRAME",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3751-15956",
+      "size": [
+        608,
+        480
+      ],
+      "radius": 18,
+      "preview": "assets/previews/graph-porcelain.png",
+      "layers": "assets/layers/graph-porcelain.json",
+      "counts": {
+        "FRAME": 11,
+        "VECTOR": 78,
+        "ELLIPSE": 24,
+        "TEXT": 11
+      }
+    },
+    {
+      "id": "3751:16080",
+      "slug": "graph-radial",
+      "section": 15,
+      "category": "基础档案与关联图谱",
+      "label": "关联图谱 · 精密半圆径向图谱",
+      "aliases": [
+        "关联图谱",
+        "半圆径向",
+        "径向图谱",
+        "穹顶图谱",
+        "方案05",
+        "radial graph",
+        "semicircle"
+      ],
+      "intent": "用三层同心半圆穹顶（核心主实体 / 业务单据 / 衍生明细）精密呈现 25 类实体的层级关系、高亮链路与四域占比。",
+      "fields": "标题栏、中心半圆四色占比环+客户总量、三层同心半圆轨道与节点、蓝色高亮路径曲线、右上精密工具条、底栏四域占比图例",
+      "visual": "608 × 480 px，舞台 576 × 408，3D 玻璃穹顶与透视阶台背景，兼具精密工程感与清晰结构分层。",
+      "check": "半圆穹顶必须严格保持正圆等比缩放（围绕地平中心），底栏图例随舞台宽度撑满。",
+      "parts": [
+        {
+          "role": "舞台 05 · 半圆径向图谱",
+          "id": "3751:16081",
+          "type": "FRAME",
+          "size": [
+            576,
+            408
+          ]
+        },
+        {
+          "role": "标题栏 05",
+          "id": "3751:16223",
+          "type": "FRAME",
+          "size": [
+            568,
+            28
+          ]
+        }
+      ],
+      "figmaName": "方案 05 · 精密半圆径向图谱",
+      "type": "FRAME",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3751-16080",
+      "size": [
+        608,
+        480
+      ],
+      "radius": 18,
+      "preview": "assets/previews/graph-radial.png",
+      "layers": "assets/layers/graph-radial.json",
+      "counts": {
+        "FRAME": 22,
+        "ELLIPSE": 70,
+        "VECTOR": 23,
+        "TEXT": 34
+      }
+    },
+    {
+      "id": "3751:16229",
+      "slug": "graph-liquid-3d",
+      "section": 15,
+      "category": "基础档案与关联图谱",
+      "label": "关联图谱 · 3D 光学液态沙盘",
+      "aliases": [
+        "关联图谱",
+        "3D 液态",
+        "光学沙盘",
+        "毛玻璃",
+        "方案06",
+        "liquid 3d",
+        "optical sandbox"
+      ],
+      "intent": "以 3D 光学液态玻璃晶核渲染底图叠加 4 张毛玻璃业务域卡与遥测底栏，呈现高管/旗舰级视觉冲击力。",
+      "fields": "标题栏、4:3 3D 光学液态玻璃渲染图、中心蓝胶囊与 4 张毛玻璃域卡（含数量与明细摘要）、5 处光学锚点引线、底栏总览遥测条",
+      "visual": "608 × 480 px，舞台 576 × 408（精准贴合 4:3 3D 底图裁切），毛玻璃卡片与 3D 底座光学锚点一一对应。",
+      "check": "内含 1152×864（4:3）光栅 3D 渲染底图；改舞台宽高比时必须按 4:3 FILL 裁切重算 5 处光学锚点坐标。",
+      "parts": [
+        {
+          "role": "标题栏 06",
+          "id": "3751:16230",
+          "type": "FRAME",
+          "size": [
+            568,
+            28
+          ]
+        },
+        {
+          "role": "舞台 06 · 3D 光学液态沙盘",
+          "id": "3751:16236",
+          "type": "FRAME",
+          "size": [
+            576,
+            408
+          ]
+        }
+      ],
+      "figmaName": "方案 06 · 3D 光学液态沙盘",
+      "type": "FRAME",
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=3751-16229",
+      "size": [
+        608,
+        480
+      ],
+      "radius": 18,
+      "preview": "assets/previews/graph-liquid-3d.png",
+      "layers": "assets/layers/graph-liquid-3d.json",
+      "counts": {
+        "FRAME": 26,
+        "TEXT": 18,
+        "VECTOR": 1,
+        "RECTANGLE": 9,
+        "ELLIPSE": 15
+      }
+    }
+  ]
+}

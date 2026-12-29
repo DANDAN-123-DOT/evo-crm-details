@@ -1,0 +1,162 @@
+/* EVO CRM 详情页组件库 · Light | 对应组件汇总整理 (3330:42007) */
+:root {
+  /* Figma 绑定变量（semi_global & EVO / Charts） */
+  --evo-detail-surface-card: #FFFFFF;
+  --evo-detail-primary: #363DFF;
+  --evo-detail-primary-tint: #F0F2FF;
+  --evo-detail-brand-0: #F0F2FF;
+  --evo-detail-brand-5: #363DFF;
+  --evo-detail-text-primary: #1D1C23;
+  --evo-detail-text-secondary: rgba(29, 28, 35, 0.8);
+  --evo-detail-border: rgba(29, 28, 35, 0.08);
+  --evo-detail-fill-subtle: rgba(46, 46, 56, 0.09);
+
+  --evo-chart-surface-card: #FFFFFF;
+  --evo-chart-surface-pill: #F6F7FA;
+  --evo-chart-text-primary: #111111;
+  --evo-chart-text-secondary: #6B7280;
+  --evo-chart-grid-line: #F0F2F5;
+  --evo-chart-border-subtle: #E8EBF0;
+  --evo-chart-series-secondary: #111111;
+
+  /* 详情页实测补充规范色与尺寸 */
+  --evo-detail-surface-canvas: #F0F0F0;
+  --evo-detail-surface-panel: #F8F9FC;
+  --evo-detail-surface-ai: #F4F6FF;
+  --evo-detail-border-card: rgba(0, 0, 0, 0.06);
+  --evo-detail-text-muted: #9DA3AE;
+  --evo-detail-positive: #3F8847;
+  --evo-detail-positive-tint: #EAF8EE;
+  --evo-detail-danger: #DC5D38;
+  --evo-detail-danger-tint: #FFF1EC;
+  --evo-detail-action-dark: #121826;
+
+  --evo-detail-card-width: 608px;
+  --evo-detail-min-height: 62px;
+  --evo-detail-gutter: 8px;
+  --evo-detail-radius-card: 18px;
+  --evo-detail-radius-strip: 16px;
+  --evo-detail-radius-stage: 14px;
+  --evo-detail-radius-panel: 12px;
+  --evo-detail-pad-x: 22px;
+  --evo-detail-pad-y: 16px;
+}
+
+/* 三列详情页容器（净宽 1840px 时单卡精确 608px） */
+.evo-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--evo-detail-gutter);
+  background: var(--evo-detail-surface-canvas);
+  color: var(--evo-detail-text-primary);
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+}
+
+.evo-detail-card {
+  box-sizing: border-box;
+  min-width: 0;
+  background: var(--evo-detail-surface-card);
+  border: 1px solid var(--evo-detail-border-card);
+  border-radius: var(--evo-detail-radius-card);
+  padding: var(--evo-detail-pad-y) var(--evo-detail-pad-x) 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 62px 最小高度摘要条 */
+.evo-detail-card--strip {
+  min-height: var(--evo-detail-min-height);
+  border-radius: var(--evo-detail-radius-strip);
+  padding: 0 var(--evo-detail-pad-x);
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* 148px 标准状态卡 */
+.evo-detail-card--state {
+  min-height: 148px;
+}
+
+/* 162px 智能洞察卡 */
+.evo-detail-card--ai {
+  min-height: 162px;
+  background: var(--evo-detail-surface-ai);
+  border-color: rgba(54, 61, 255, 0.16);
+}
+
+.evo-detail-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 24px;
+}
+
+.evo-detail-card__title {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--evo-detail-text-primary);
+}
+
+.evo-detail-card__title--compact {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--evo-chart-text-primary);
+}
+
+.evo-detail-card__action {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--evo-detail-primary);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.evo-detail-panel {
+  background: var(--evo-detail-surface-panel);
+  border-radius: var(--evo-detail-radius-panel);
+  padding: 14px 16px;
+}
+
+.evo-detail-stage {
+  border-radius: var(--evo-detail-radius-stage);
+  border: 1px solid var(--evo-chart-border-subtle);
+  overflow: hidden;
+  position: relative;
+}
+
+.evo-detail-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  background: var(--evo-chart-surface-pill);
+  color: var(--evo-chart-text-secondary);
+}
+
+.evo-detail-badge--brand { background: var(--evo-detail-primary-tint); color: var(--evo-detail-primary); }
+.evo-detail-badge--positive { background: var(--evo-detail-positive-tint); color: var(--evo-detail-positive); }
+.evo-detail-badge--danger { background: var(--evo-detail-danger-tint); color: var(--evo-detail-danger); }
+
+.evo-detail-field__label {
+  font-size: 11px;
+  line-height: 15px;
+  color: var(--evo-detail-text-muted);
+}
+
+.evo-detail-field__value {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--evo-chart-text-primary);
+}
